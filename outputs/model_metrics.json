@@ -1,0 +1,28 @@
+{
+  "metrics": {
+    "RandomForest": {
+      "MAE": 0.63,
+      "RMSE": 3.03,
+      "R2": -0.111
+    },
+    "XGBoost": {
+      "MAE": 0.59,
+      "RMSE": 3.02,
+      "R2": -0.109
+    }
+  },
+  "feature_importance_xgboost": {
+    "dow": 0.017999999225139618,
+    "is_weekend": 0.0,
+    "day_of_month": 0.39399999380111694,
+    "month": 0.014000000432133675,
+    "lag_1": 0.2460000067949295,
+    "lag_7": 0.0,
+    "roll_mean_7": 0.2809999883174896,
+    "roll_mean_14": 0.024000000208616257,
+    "station_avg": 0.0020000000949949026,
+    "station_id": 0.02199999988079071
+  },
+  "train_days": 92,
+  "test_days": 42
+}

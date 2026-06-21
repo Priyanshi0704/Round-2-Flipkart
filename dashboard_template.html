@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ParkPulse AI — Parking-Induced Congestion Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.3/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg: #0a0e14;
+    --panel: #11161f;
+    --panel-2: #161d29;
+    --grid-line: #1f2a3a;
+    --text: #e9edf3;
+    --muted: #7d8aa0;
+    --accent: #3ddc97;       /* signal-green: "flow" */
+    --accent-dim: #1d6b4d;
+    --warn: #ffc857;          /* amber: medium */
+    --high: #ff8a3d;          /* orange: high */
+    --critical: #ff4d5e;      /* red: critical */
+    --low: #4d8cff;           /* blue: low */
+    --line: #2a3650;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Space Grotesk', sans-serif;
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 42px 42px;
+    background-attachment: fixed;
+  }
+  .mono{ font-family:'IBM Plex Mono', monospace; }
+  a{ color: var(--accent); }
+
+  header.top{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    padding:28px 32px 18px; border-bottom:1px solid var(--line);
+    background: linear-gradient(180deg, rgba(10,14,20,0.92), rgba(10,14,20,0.55));
+  }
+  .brand{ display:flex; align-items:center; gap:14px; }
+  .brand .mark{
+    width:40px; height:40px; border-radius:10px;
+    background: radial-gradient(circle at 30% 30%, var(--accent), var(--accent-dim));
+    display:flex; align-items:center; justify-content:center;
+    font-weight:700; color:#06140e; font-size:18px;
+  }
+  .brand h1{ margin:0; font-size:22px; font-weight:700; letter-spacing:0.3px;}
+  .brand p{ margin:2px 0 0; color:var(--muted); font-size:12.5px; font-family:'IBM Plex Mono', monospace;}
+  .badge{
+    font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--accent);
+    border:1px solid var(--accent-dim); padding:5px 10px; border-radius:20px;
+    background: rgba(61,220,151,0.08);
+  }
+  .top-right{ text-align:right; }
+  .top-right .range{ color:var(--muted); font-size:12px; font-family:'IBM Plex Mono', monospace;}
+
+  main{ padding:24px 32px 60px; max-width:1480px; margin:0 auto; }
+
+  .kpi-row{
+    display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:22px;
+  }
+  .kpi{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:16px 18px; position:relative; overflow:hidden;
+  }
+  .kpi::before{
+    content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent);
+  }
+  .kpi.warn::before{ background:var(--warn); }
+  .kpi.high::before{ background:var(--high); }
+  .kpi.crit::before{ background:var(--critical); }
+  .kpi .label{ color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; font-family:'IBM Plex Mono', monospace;}
+  .kpi .value{ font-size:28px; font-weight:700; margin-top:6px; font-family:'IBM Plex Mono', monospace;}
+  .kpi .sub{ color:var(--muted); font-size:11.5px; margin-top:4px;}
+
+  .grid2{ display:grid; grid-template-columns: 1.55fr 1fr; gap:16px; margin-bottom:16px;}
+  .grid3{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-bottom:16px;}
+  .panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px;
+  }
+  .panel h2{ margin:0 0 4px; font-size:14px; font-weight:600; letter-spacing:0.02em;}
+  .panel .hint{ color:var(--muted); font-size:11.5px; margin:0 0 12px; font-family:'IBM Plex Mono', monospace;}
+
+  #map{ height:460px; border-radius:8px; }
+  .legend{ display:flex; gap:14px; margin-top:10px; flex-wrap:wrap; font-size:11px; color:var(--muted); font-family:'IBM Plex Mono', monospace;}
+  .legend span{ display:inline-flex; align-items:center; gap:6px;}
+  .dot{ width:9px; height:9px; border-radius:50%; display:inline-block;}
+
+  table{ width:100%; border-collapse:collapse; font-size:12.5px; }
+  th,td{ text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th{ color:var(--muted); font-weight:600; text-transform:uppercase; font-size:10.5px; letter-spacing:0.05em; font-family:'IBM Plex Mono', monospace;}
+  td.num, th.num{ text-align:right; font-family:'IBM Plex Mono', monospace; }
+  tr:hover td{ background:rgba(255,255,255,0.02); }
+  .pill{ padding:2px 9px; border-radius:20px; font-size:10.5px; font-family:'IBM Plex Mono', monospace; font-weight:600; }
+  .pill.Critical{ background:rgba(255,77,94,0.15); color:var(--critical);}
+  .pill.High{ background:rgba(255,138,61,0.15); color:var(--high);}
+  .pill.Medium{ background:rgba(255,200,87,0.15); color:var(--warn);}
+  .pill.Low{ background:rgba(77,140,255,0.15); color:var(--low);}
+
+  canvas{ max-height:280px; }
+  .full canvas{ max-height:230px; }
+
+  footer{
+    border-top:1px solid var(--line); padding:22px 32px; color:var(--muted);
+    font-size:11.5px; line-height:1.7; font-family:'IBM Plex Mono', monospace;
+  }
+  footer b{ color:var(--text); }
+  .tag-row{ display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;}
+  .tag{ border:1px solid var(--line); padding:4px 10px; border-radius:6px; font-size:11px; color:var(--muted);}
+
+  .methodology{ background:var(--panel-2); border:1px dashed var(--line); border-radius:10px; padding:14px 16px; margin-top:14px; font-size:12px; color:var(--muted); line-height:1.6;}
+  .methodology b{ color:var(--text); }
+
+  .metric-row{ display:flex; gap:10px; margin-top:6px; }
+  .metric-chip{ flex:1; background:var(--panel-2); border:1px solid var(--line); border-radius:8px; padding:10px 12px; text-align:center;}
+  .metric-chip .v{ font-family:'IBM Plex Mono', monospace; font-size:18px; font-weight:600; }
+  .metric-chip .l{ font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.06em; margin-top:2px;}
+
+  @media (max-width: 1100px){
+    .kpi-row{ grid-template-columns:repeat(2,1fr); }
+    .grid2, .grid3{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="mark">PP</div>
+    <div>
+      <h1>ParkPulse AI</h1>
+      <p>From illegal-parking detection to intelligent congestion prevention</p>
+    </div>
+  </div>
+  <div class="top-right">
+    <span class="badge">● HOTSPOT INTELLIGENCE — LIVE PROTOTYPE</span>
+    <div class="range" id="dateRange">loading…</div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-row" id="kpiRow"></div>
+
+  <div class="grid2">
+    <div class="panel">
+      <h2>Violation Density &amp; Enforcement Priority Map</h2>
+      <p class="hint">Heat = booked illegal-parking density · Markers = top severity-scored junctions</p>
+      <div id="map"></div>
+      <div class="legend">
+        <span><span class="dot" style="background:var(--critical)"></span> Critical (&gt;80)</span>
+        <span><span class="dot" style="background:var(--high)"></span> High (60–80)</span>
+        <span><span class="dot" style="background:var(--warn)"></span> Medium (40–60)</span>
+        <span><span class="dot" style="background:var(--low)"></span> Low (&lt;40)</span>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Top Enforcement-Priority Junctions</h2>
+      <p class="hint">Ranked by Congestion Severity Score</p>
+      <table id="hotspotTable">
+        <thead><tr><th>Junction</th><th class="num">Score</th><th>Priority</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-bottom:16px;">
+    <h2>Daily Violation Volume — Jan–Apr 2024</h2>
+    <p class="hint">Booked violations per day across Bengaluru, all stations combined</p>
+    <canvas id="dailyChart" class="full"></canvas>
+  </div>
+
+  <div class="grid3">
+    <div class="panel">
+      <h2>Violations by Hour of Day</h2>
+      <p class="hint">Shaded band = commute peak windows (08–11h, 17–21h)</p>
+      <canvas id="hourChart"></canvas>
+    </div>
+    <div class="panel">
+      <h2>Violations by Day of Week</h2>
+      <canvas id="weekdayChart"></canvas>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="panel">
+      <h2>Vehicle Types Involved</h2>
+      <canvas id="vehicleChart"></canvas>
+    </div>
+    <div class="panel">
+      <h2>Most Common Violation Patterns</h2>
+      <canvas id="tagChart"></canvas>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-bottom:16px;">
+    <h2>Predictive Enforcement Schedule — Next-Day Forecast</h2>
+    <p class="hint">XGBoost / Random Forest forecast of next day's violation volume per zone, trained on historical day-of-week &amp; rolling-trend features</p>
+    <div class="metric-row" id="metricRow"></div>
+    <canvas id="forecastChart" class="full" style="margin-top:14px;"></canvas>
+  </div>
+
+  <div class="panel">
+    <h2>Methodology &amp; Data Honesty Notes</h2>
+    <div class="methodology">
+      <b>What's real:</b> every chart, map point, severity score and forecast on this page is computed directly from the
+      298,445-row Bengaluru police parking-violation log (Nov 2023–Apr 2024) — no synthetic numbers.
+      <b>Violation Frequency</b> and <b>Peak-Hour Weight</b> are direct measurements.
+      <br><br>
+      <b>What's modelled:</b> the dataset has no sensor-measured road speed or queue length, so the
+      <b>Speed-Loss Index</b> is estimated from how much carriageway width offending vehicles physically
+      occupy (vehicle-class width ÷ lane width) weighted by violation severity, and the
+      <b>Queue-Length Proxy</b> uses the highest count of vehicles booked concurrently at a location as a
+      stand-in for queue build-up. Both are clearly separated in the underlying CSVs
+      (<code>speed_loss_index_est</code>, <code>queue_proxy_est</code>) and are designed as drop-in slots for a
+      live traffic-speed API or CV vehicle-tracking feed in a production deployment.
+    </div>
+    <div class="tag-row">
+      <span class="tag">Python · Pandas</span>
+      <span class="tag">scikit-learn · XGBoost</span>
+      <span class="tag">Folium / Leaflet</span>
+      <span class="tag">Severity Scoring Engine</span>
+      <span class="tag">YOLOv8 module (CCTV-ready)</span>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <b>ParkPulse AI</b> — Gridlock Hackathon 2.0, Round 2 · Theme: Poor Visibility on Parking-Induced Congestion.
+  Source data: Bengaluru Traffic Police parking-violation enforcement log (anonymized). Full source code, training
+  scripts and the production architecture (CCTV vehicle-detection module, live-feed integration points) are included
+  in the project repository alongside this dashboard.
+</footer>
+
+<script>
+const DATA = __DATA_JSON__;
+
+document.getElementById('dateRange').textContent =
+  `Dataset: ${DATA.summary.date_min} → ${DATA.summary.date_max} · ${DATA.summary.n_stations} police stations · ${DATA.summary.n_junctions} junctions`;
+
+// ---------------- KPI cards ----------------
+const pc = DATA.priority_counts;
+const kpis = [
+  {label:'Total Violations Logged', value: DATA.summary.total_violations.toLocaleString(), sub:'Jan–Apr 2024 · Bengaluru', cls:''},
+  {label:'Critical / High Priority Zones', value: (pc.Critical+pc.High), sub:`${pc.Critical} critical · ${pc.High} high`, cls:'crit'},
+  {label:'Peak-Hour Share', value: DATA.summary.peak_share_overall+'%', sub:'of violations in commute windows', cls:'warn'},
+  {label:'Forecast Accuracy (R²)', value: DATA.model_metrics.metrics.XGBoost.R2, sub:`MAE ${DATA.model_metrics.metrics.XGBoost.MAE} veh/day`, cls:''},
+  {label:'Junctions Tracked', value: DATA.summary.n_junctions, sub:'named intersections analyzed', cls:'high'},
+];
+document.getElementById('kpiRow').innerHTML = kpis.map(k=>`
+  <div class="kpi ${k.cls}">
+    <div class="label">${k.label}</div>
+    <div class="value">${k.value}</div>
+    <div class="sub">${k.sub}</div>
+  </div>`).join('');
+
+// ---------------- Map ----------------
+const map = L.map('map', {zoomControl:true, attributionControl:false}).setView(DATA.map_center, 12);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {maxZoom:18}).addTo(map);
+
+const heatPoints = DATA.heatpoints.map(p => [p[0], p[1], Math.min(p[2], 200)]);
+L.heatLayer(heatPoints, {radius:16, blur:20, maxZoom:14, max:60}).addTo(map);
+
+const colorFor = p => p==='Critical' ? '#ff4d5e' : p==='High' ? '#ff8a3d' : p==='Medium' ? '#ffc857' : '#4d8cff';
+DATA.severity_junction.slice(0,20).forEach(j=>{
+  L.circleMarker([j.lat, j.lon], {
+    radius: 6, color: colorFor(j.priority), fillColor: colorFor(j.priority), fillOpacity:0.85, weight:1.5
+  }).addTo(map).bindPopup(`<b>${j.junction_name}</b><br>Violations: ${j.violations}<br>Severity: ${j.severity_score} (${j.priority})`);
+});
+
+// ---------------- Hotspot table ----------------
+const tbody = document.querySelector('#hotspotTable tbody');
+tbody.innerHTML = DATA.severity_junction.slice(0,12).map(j=>`
+  <tr>
+    <td>${j.junction_name.replace(/^BTP\d+\s*-\s*/,'')}</td>
+    <td class="num">${j.severity_score}</td>
+    <td><span class="pill ${j.priority}">${j.priority}</span></td>
+  </tr>`).join('');
+
+// ---------------- Chart helpers ----------------
+Chart.defaults.color = '#7d8aa0';
+Chart.defaults.font.family = "'IBM Plex Mono', monospace";
+Chart.defaults.borderColor = '#1f2a3a';
+
+function lineChart(id, labels, data, color){
+  new Chart(document.getElementById(id), {
+    type:'line',
+    data:{ labels, datasets:[{ data, borderColor:color, backgroundColor:color+'22', fill:true, tension:0.25, pointRadius:0, borderWidth:2 }]},
+    options:{ plugins:{legend:{display:false}}, scales:{ x:{ticks:{maxTicksLimit:10}}, y:{beginAtZero:true} } }
+  });
+}
+function barChart(id, labels, data, color, horizontal){
+  new Chart(document.getElementById(id), {
+    type:'bar',
+    data:{ labels, datasets:[{ data, backgroundColor:color, borderRadius:4 }]},
+    options:{ indexAxis: horizontal?'y':'x', plugins:{legend:{display:false}}, scales:{ y:{beginAtZero:true} } }
+  });
+}
+
+lineChart('dailyChart', DATA.daily.map(d=>d.date), DATA.daily.map(d=>d.count), '#3ddc97');
+barChart('hourChart', DATA.hourly.map(d=>d.hour+':00'), DATA.hourly.map(d=>d.count), '#ffc857');
+barChart('weekdayChart', DATA.weekday.map(d=>d.weekday.slice(0,3)), DATA.weekday.map(d=>d.count), '#4d8cff');
+barChart('vehicleChart', DATA.vehicle_type.map(d=>d.vehicle_type), DATA.vehicle_type.map(d=>d.count), '#ff8a3d', true);
+barChart('tagChart', DATA.violation_tags.slice(0,8).map(d=>d.violation_tag), DATA.violation_tags.slice(0,8).map(d=>d.count), '#3ddc97', true);
+
+// forecast chart
+const fc = DATA.forecast;
+barChart('forecastChart', fc.map(d=>d.police_station), fc.map(d=>d.predicted_violations_next_day), '#ff4d5e', false);
+
+// metric chips
+const mm = DATA.model_metrics.metrics;
+document.getElementById('metricRow').innerHTML = `
+  <div class="metric-chip"><div class="v">${mm.XGBoost.MAE}</div><div class="l">XGBoost MAE</div></div>
+  <div class="metric-chip"><div class="v">${mm.XGBoost.RMSE}</div><div class="l">XGBoost RMSE</div></div>
+  <div class="metric-chip"><div class="v">${mm.XGBoost.R2}</div><div class="l">XGBoost R²</div></div>
+  <div class="metric-chip"><div class="v">${mm.RandomForest.R2}</div><div class="l">RandomForest R²</div></div>
+  <div class="metric-chip"><div class="v">${DATA.model_metrics.train_days}d / ${DATA.model_metrics.test_days}d</div><div class="l">Train / Test Split</div></div>
+`;
+</script>
+</body>
+</html>

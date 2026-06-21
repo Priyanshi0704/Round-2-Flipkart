@@ -1,0 +1,1449 @@
+police_station,date,violation_count,pred_RandomForest,pred_XGBoost
+HAL Old Airport,2024-03-13,227,199.7,205.4
+Madiwala,2024-03-13,9,16.6,15.6
+Halasur,2024-03-13,15,27.5,27.9
+Chamarajpet,2024-03-13,36,37.3,31.9
+Malleshwaram,2024-03-13,115,113.7,107.6
+Jalahalli,2024-03-13,2,6.4,6.2
+Upparpet,2024-03-13,170,216.1,186.1
+Mahadevapura,2024-03-13,35,43.5,45.7
+Yelahanka,2024-03-13,7,17.4,14.2
+Sadashivanagar,2024-03-13,4,5.4,4.4
+Kodigehalli,2024-03-13,153,61.8,62.3
+Shivajinagar,2024-03-13,148,149.6,132.0
+Banashankari,2024-03-13,5,8.3,7.3
+J.P. Nagar,2024-03-13,14,12.2,13.9
+Chikkajala,2024-03-13,32,44.9,47.4
+HSR Layout,2024-03-13,10,14.6,16.1
+Sheshadripuram,2024-03-13,52,24.7,23.8
+Ashok Nagar,2024-03-13,16,19.2,19.0
+Banaswadi,2024-03-13,27,25.6,24.5
+Thalagattapura,2024-03-13,10,5.4,4.9
+High ground,2024-03-13,17,18.7,17.5
+Jayanagara,2024-03-13,49,22.6,22.2
+Hulimavu,2024-03-13,127,22.5,21.7
+Yeshwanthpura,2024-03-13,6,20.6,18.3
+City Market,2024-03-13,123,133.3,144.4
+Pulikeshinagar(F.Town),2024-03-13,89,26.8,24.8
+Vijayanagara,2024-03-13,157,112.7,102.6
+Bellandur,2024-03-13,28,24.1,23.2
+Chikkabanavara,2024-03-13,19,4.9,4.4
+K.R. Pura,2024-03-13,37,42.0,40.9
+Whitefield,2024-03-13,8,29.8,25.3
+Kengeri,2024-03-13,0,2.1,2.7
+Jeevanbheemanagar,2024-03-13,19,41.8,41.2
+Hebbala,2024-03-13,2,30.5,33.6
+Wilson Garden,2024-03-13,15,17.5,16.2
+K.G. Halli,2024-03-13,1,8.4,8.6
+R.T. Nagar,2024-03-13,3,6.7,7.2
+Rajajinagar,2024-03-13,50,47.6,44.3
+Mico Layout,2024-03-13,14,12.6,12.3
+Hennuru,2024-03-13,0,3.0,3.2
+Jnanabharathi,2024-03-13,1,6.0,6.5
+Electronic City,2024-03-13,5,25.9,25.5
+Basavanagudi,2024-03-13,1,14.8,15.7
+Devanahalli Airport,2024-03-13,2,9.2,9.1
+Magadi Road,2024-03-13,26,43.1,41.0
+V.V.Puram (C.Pet),2024-03-13,23,29.8,39.5
+Kamakshipalya,2024-03-13,13,10.2,10.5
+Byatarayanapura,2024-03-13,12,26.7,27.5
+No Police Station,2024-03-13,0,2.0,2.5
+Cubbon Park,2024-03-13,6,17.0,15.0
+Adugodi,2024-03-13,84,23.9,24.7
+K.S. Layout,2024-03-13,21,6.4,7.7
+Peenya,2024-03-13,13,5.4,5.2
+Halasuru Gate,2024-03-13,41,35.5,33.2
+Bellandur,2024-03-14,28,21.0,22.8
+Malleshwaram,2024-03-14,103,123.4,117.4
+Halasur,2024-03-14,21,22.4,20.5
+R.T. Nagar,2024-03-14,3,6.6,5.9
+Kodigehalli,2024-03-14,127,102.3,130.2
+Madiwala,2024-03-14,10,12.8,12.3
+No Police Station,2024-03-14,1,2.1,2.5
+Chikkajala,2024-03-14,107,42.6,42.7
+J.P. Nagar,2024-03-14,11,12.7,12.4
+Vijayanagara,2024-03-14,103,98.5,99.2
+Hennuru,2024-03-14,2,3.0,3.2
+Byatarayanapura,2024-03-14,29,25.9,25.8
+Electronic City,2024-03-14,20,24.6,24.2
+Mahadevapura,2024-03-14,65,43.2,45.4
+Jayanagara,2024-03-14,12,31.2,33.9
+Basavanagudi,2024-03-14,21,14.1,15.1
+Hulimavu,2024-03-14,36,57.7,66.5
+Yelahanka,2024-03-14,19,17.3,14.6
+Banaswadi,2024-03-14,29,27.1,26.9
+Sheshadripuram,2024-03-14,32,32.9,32.5
+K.G. Halli,2024-03-14,1,8.2,7.2
+HSR Layout,2024-03-14,16,14.7,15.4
+Ashok Nagar,2024-03-14,2,19.4,18.9
+Devanahalli Airport,2024-03-14,8,8.2,7.5
+Chikkabanavara,2024-03-14,5,7.3,7.9
+Banashankari,2024-03-14,14,7.8,6.8
+High ground,2024-03-14,12,18.6,17.8
+K.R. Pura,2024-03-14,5,42.4,34.3
+K.S. Layout,2024-03-14,16,7.9,8.0
+V.V.Puram (C.Pet),2024-03-14,22,25.7,22.7
+Pulikeshinagar(F.Town),2024-03-14,41,42.5,43.1
+Shivajinagar,2024-03-14,68,161.1,170.4
+Yeshwanthpura,2024-03-14,23,17.3,14.6
+Whitefield,2024-03-14,8,24.8,24.6
+Adugodi,2024-03-14,45,40.2,36.6
+Thalagattapura,2024-03-14,21,6.3,7.0
+Peenya,2024-03-14,10,6.5,6.6
+Cubbon Park,2024-03-14,42,12.2,13.5
+Hebbala,2024-03-14,23,21.9,20.6
+Kamakshipalya,2024-03-14,21,9.9,10.5
+Wilson Garden,2024-03-14,41,17.6,18.7
+Jalahalli,2024-03-14,1,6.0,5.3
+Upparpet,2024-03-14,171,206.2,200.2
+Jeevanbheemanagar,2024-03-14,66,38.8,39.6
+Kengeri,2024-03-14,6,2.2,2.7
+Rajajinagar,2024-03-14,63,51.7,44.9
+Jnanabharathi,2024-03-14,3,5.1,4.9
+Sadashivanagar,2024-03-14,5,5.2,4.6
+Chamarajpet,2024-03-14,27,35.3,30.4
+Mico Layout,2024-03-14,18,13.3,13.5
+Halasuru Gate,2024-03-14,34,35.2,33.2
+City Market,2024-03-14,92,124.0,128.9
+Magadi Road,2024-03-14,87,37.6,34.6
+HAL Old Airport,2024-03-14,165,167.5,168.0
+Peenya,2024-03-15,0,5.9,6.4
+Jayanagara,2024-03-15,13,24.7,24.4
+K.G. Halli,2024-03-15,3,7.9,6.9
+Yeshwanthpura,2024-03-15,2,17.9,19.0
+Kodigehalli,2024-03-15,82,68.6,73.3
+Byatarayanapura,2024-03-15,54,27.1,27.9
+Jeevanbheemanagar,2024-03-15,30,48.1,43.4
+Kamakshipalya,2024-03-15,31,9.8,10.4
+Whitefield,2024-03-15,14,23.6,21.9
+Madiwala,2024-03-15,7,10.8,11.0
+Sheshadripuram,2024-03-15,77,26.4,25.2
+Halasur,2024-03-15,16,22.5,21.8
+Yelahanka,2024-03-15,23,17.5,15.3
+Hulimavu,2024-03-15,10,34.4,32.3
+Malleshwaram,2024-03-15,109,134.3,148.6
+R.T. Nagar,2024-03-15,4,6.8,5.7
+Mahadevapura,2024-03-15,53,46.7,49.2
+Rajajinagar,2024-03-15,72,54.1,48.1
+Vijayanagara,2024-03-15,125,88.2,86.7
+Thalagattapura,2024-03-15,3,8.2,7.8
+Shivajinagar,2024-03-15,123,131.3,119.7
+HAL Old Airport,2024-03-15,307,142.4,126.6
+Basavanagudi,2024-03-15,9,15.5,16.6
+J.P. Nagar,2024-03-15,30,11.9,13.0
+K.R. Pura,2024-03-15,43,36.3,35.7
+Jnanabharathi,2024-03-15,0,4.9,4.6
+No Police Station,2024-03-15,2,2.2,2.5
+Banashankari,2024-03-15,7,9.0,8.4
+Kengeri,2024-03-15,10,2.3,3.2
+Mico Layout,2024-03-15,17,13.4,13.1
+Magadi Road,2024-03-15,78,51.1,46.6
+Chikkajala,2024-03-15,38,58.5,58.3
+Wilson Garden,2024-03-15,7,18.5,20.8
+Halasuru Gate,2024-03-15,59,38.5,30.2
+Jalahalli,2024-03-15,1,5.5,4.8
+Chamarajpet,2024-03-15,42,32.2,29.5
+V.V.Puram (C.Pet),2024-03-15,12,24.9,23.7
+Cubbon Park,2024-03-15,10,15.3,18.0
+Sadashivanagar,2024-03-15,21,5.6,4.7
+HSR Layout,2024-03-15,14,15.2,15.8
+Electronic City,2024-03-15,24,25.1,24.3
+Ashok Nagar,2024-03-15,11,14.0,15.2
+Pulikeshinagar(F.Town),2024-03-15,26,34.1,30.4
+Hennuru,2024-03-15,5,3.1,3.1
+Devanahalli Airport,2024-03-15,10,8.4,8.4
+City Market,2024-03-15,84,118.2,107.2
+Upparpet,2024-03-15,133,221.3,195.2
+High ground,2024-03-15,4,18.7,17.6
+K.S. Layout,2024-03-15,18,10.6,9.3
+Chikkabanavara,2024-03-15,8,6.2,6.0
+Bellandur,2024-03-15,24,20.5,20.8
+Hebbala,2024-03-15,2,22.8,22.3
+Banaswadi,2024-03-15,16,29.3,33.4
+Adugodi,2024-03-15,15,30.8,28.8
+J.P. Nagar,2024-03-16,25,13.2,14.8
+Mahadevapura,2024-03-16,56,46.4,45.7
+K.S. Layout,2024-03-16,6,9.2,9.4
+Sheshadripuram,2024-03-16,13,39.6,36.2
+Shivajinagar,2024-03-16,109,142.1,178.0
+Madiwala,2024-03-16,22,10.6,10.0
+Kodigehalli,2024-03-16,74,67.6,75.3
+Magadi Road,2024-03-16,39,52.6,43.3
+Wilson Garden,2024-03-16,25,17.4,15.1
+Jalahalli,2024-03-16,1,5.1,4.6
+Adugodi,2024-03-16,27,25.1,20.4
+Ashok Nagar,2024-03-16,4,14.3,16.3
+HSR Layout,2024-03-16,20,15.0,15.9
+Hebbala,2024-03-16,48,21.1,19.7
+Chikkajala,2024-03-16,18,43.8,42.8
+No Police Station,2024-03-16,1,2.3,2.5
+Yeshwanthpura,2024-03-16,14,16.9,13.8
+K.G. Halli,2024-03-16,2,7.8,6.9
+Malleshwaram,2024-03-16,107,137.4,109.2
+Whitefield,2024-03-16,31,19.6,17.7
+Kamakshipalya,2024-03-16,8,11.0,13.5
+Jeevanbheemanagar,2024-03-16,45,37.7,35.7
+Peenya,2024-03-16,2,5.3,4.5
+Rajajinagar,2024-03-16,47,59.6,49.5
+R.T. Nagar,2024-03-16,3,6.7,5.7
+Cubbon Park,2024-03-16,14,14.9,15.6
+Kengeri,2024-03-16,0,3.1,4.0
+Banaswadi,2024-03-16,33,26.4,27.2
+Pulikeshinagar(F.Town),2024-03-16,23,29.6,25.0
+Hulimavu,2024-03-16,10,29.0,25.2
+Thalagattapura,2024-03-16,3,7.2,5.5
+Byatarayanapura,2024-03-16,19,35.0,35.5
+HAL Old Airport,2024-03-16,113,134.4,79.0
+Upparpet,2024-03-16,220,150.3,124.5
+Basavanagudi,2024-03-16,14,14.5,16.0
+Devanahalli Airport,2024-03-16,0,9.5,9.1
+Halasuru Gate,2024-03-16,16,47.1,40.7
+Sadashivanagar,2024-03-16,1,7.7,6.9
+Bellandur,2024-03-16,20,21.6,23.0
+Jayanagara,2024-03-16,15,24.8,22.0
+Vijayanagara,2024-03-16,77,91.2,85.5
+K.R. Pura,2024-03-16,17,39.5,41.8
+High ground,2024-03-16,11,22.1,17.3
+Yelahanka,2024-03-16,23,15.4,14.4
+Jnanabharathi,2024-03-16,3,4.6,4.5
+Banashankari,2024-03-16,6,7.8,7.3
+Hennuru,2024-03-16,3,3.1,3.2
+City Market,2024-03-16,107,117.8,101.9
+Electronic City,2024-03-16,28,27.2,29.8
+Mico Layout,2024-03-16,13,13.9,12.9
+Halasur,2024-03-16,20,21.2,21.1
+Chikkabanavara,2024-03-16,20,6.0,6.9
+V.V.Puram (C.Pet),2024-03-16,19,22.9,22.2
+Chamarajpet,2024-03-16,61,39.4,31.4
+Kodigehalli,2024-03-17,98,70.7,73.8
+K.G. Halli,2024-03-17,1,8.0,7.4
+Adugodi,2024-03-17,36,27.9,24.2
+Banashankari,2024-03-17,4,7.7,7.8
+City Market,2024-03-17,123,144.4,152.9
+Kengeri,2024-03-17,7,2.5,2.9
+Magadi Road,2024-03-17,60,44.6,39.8
+Byatarayanapura,2024-03-17,35,23.8,26.1
+Wilson Garden,2024-03-17,17,18.1,18.6
+HSR Layout,2024-03-17,20,17.1,14.9
+Devanahalli Airport,2024-03-17,2,7.3,6.6
+Halasur,2024-03-17,7,19.5,19.4
+Hebbala,2024-03-17,38,25.0,26.7
+V.V.Puram (C.Pet),2024-03-17,11,23.4,23.4
+Jalahalli,2024-03-17,6,5.7,4.8
+Upparpet,2024-03-17,98,226.0,265.4
+Banaswadi,2024-03-17,9,27.1,25.8
+Bellandur,2024-03-17,16,21.2,21.5
+Ashok Nagar,2024-03-17,8,14.7,16.5
+Cubbon Park,2024-03-17,4,14.1,15.1
+No Police Station,2024-03-17,0,2.2,2.6
+High ground,2024-03-17,14,15.6,15.1
+Yeshwanthpura,2024-03-17,32,17.7,15.8
+Pulikeshinagar(F.Town),2024-03-17,6,28.7,27.3
+HAL Old Airport,2024-03-17,24,111.1,60.9
+R.T. Nagar,2024-03-17,2,7.3,5.7
+Vijayanagara,2024-03-17,53,104.6,103.4
+Yelahanka,2024-03-17,6,17.2,16.3
+K.R. Pura,2024-03-17,53,34.3,38.6
+J.P. Nagar,2024-03-17,15,15.7,17.8
+Sadashivanagar,2024-03-17,7,6.1,5.1
+Hennuru,2024-03-17,0,3.0,3.4
+Jayanagara,2024-03-17,6,23.4,21.7
+Halasuru Gate,2024-03-17,25,35.7,34.1
+Electronic City,2024-03-17,93,29.6,31.2
+Shivajinagar,2024-03-17,235,164.9,196.4
+Jnanabharathi,2024-03-17,4,4.8,4.6
+Sheshadripuram,2024-03-17,0,25.6,20.8
+Mico Layout,2024-03-17,37,14.1,13.6
+K.S. Layout,2024-03-17,10,8.2,7.6
+Mahadevapura,2024-03-17,99,50.7,49.7
+Hulimavu,2024-03-17,55,24.6,17.9
+Rajajinagar,2024-03-17,38,49.9,47.1
+Chamarajpet,2024-03-17,51,44.9,40.1
+Madiwala,2024-03-17,2,14.5,15.7
+Jeevanbheemanagar,2024-03-17,34,40.6,47.0
+Peenya,2024-03-17,7,5.5,4.6
+Thalagattapura,2024-03-17,0,6.5,5.3
+Malleshwaram,2024-03-17,126,136.9,134.4
+Whitefield,2024-03-17,2,20.4,19.9
+Chikkajala,2024-03-17,27,40.3,42.4
+Basavanagudi,2024-03-17,15,15.8,17.5
+Chikkabanavara,2024-03-17,0,10.4,7.8
+Kamakshipalya,2024-03-17,30,12.8,11.7
+Pulikeshinagar(F.Town),2024-03-18,12,18.1,17.8
+Banashankari,2024-03-18,0,6.3,4.2
+J.P. Nagar,2024-03-18,36,10.9,10.5
+Shivajinagar,2024-03-18,234,142.6,114.1
+Kodigehalli,2024-03-18,25,62.1,67.2
+City Market,2024-03-18,141,105.9,87.0
+Kamakshipalya,2024-03-18,4,12.5,10.0
+Sadashivanagar,2024-03-18,4,5.7,3.7
+Yeshwanthpura,2024-03-18,17,14.2,12.2
+Devanahalli Airport,2024-03-18,1,6.1,4.3
+Bellandur,2024-03-18,11,14.1,16.6
+Vijayanagara,2024-03-18,72,84.1,74.8
+K.R. Pura,2024-03-18,20,29.7,26.2
+HSR Layout,2024-03-18,0,14.1,9.6
+Halasur,2024-03-18,1,12.9,11.4
+Whitefield,2024-03-18,4,13.6,11.1
+Upparpet,2024-03-18,198,120.3,84.3
+Chamarajpet,2024-03-18,5,31.5,34.2
+Jeevanbheemanagar,2024-03-18,18,29.0,21.3
+Kengeri,2024-03-18,1,3.4,2.3
+Malleshwaram,2024-03-18,216,139.4,127.1
+Wilson Garden,2024-03-18,7,12.8,11.3
+Madiwala,2024-03-18,7,12.1,8.2
+Thalagattapura,2024-03-18,0,5.7,3.9
+Yelahanka,2024-03-18,6,13.4,10.4
+Chikkabanavara,2024-03-18,1,6.7,4.4
+R.T. Nagar,2024-03-18,10,6.8,3.8
+Electronic City,2024-03-18,10,29.7,28.6
+Rajajinagar,2024-03-18,8,37.5,37.5
+Halasuru Gate,2024-03-18,37,30.9,17.0
+Chikkajala,2024-03-18,13,35.1,28.4
+Jayanagara,2024-03-18,3,13.7,12.2
+Basavanagudi,2024-03-18,1,14.2,12.0
+Sheshadripuram,2024-03-18,11,15.6,13.1
+K.S. Layout,2024-03-18,2,7.4,6.5
+Mico Layout,2024-03-18,12,14.5,13.8
+Hennuru,2024-03-18,0,2.9,1.5
+Jnanabharathi,2024-03-18,1,4.5,2.4
+Hulimavu,2024-03-18,21,27.8,23.8
+Mahadevapura,2024-03-18,27,39.3,38.4
+K.G. Halli,2024-03-18,0,7.1,4.1
+Byatarayanapura,2024-03-18,9,19.8,15.6
+Ashok Nagar,2024-03-18,4,14.7,11.8
+Jalahalli,2024-03-18,4,4.7,3.3
+High ground,2024-03-18,1,14.2,10.5
+Hebbala,2024-03-18,0,17.7,17.1
+Banaswadi,2024-03-18,12,17.0,15.0
+Adugodi,2024-03-18,43,22.5,19.6
+V.V.Puram (C.Pet),2024-03-18,14,14.9,11.8
+HAL Old Airport,2024-03-18,7,100.4,59.0
+No Police Station,2024-03-18,0,2.0,0.9
+Cubbon Park,2024-03-18,67,16.3,10.2
+Peenya,2024-03-18,1,5.7,4.1
+Magadi Road,2024-03-18,22,37.4,38.3
+Banashankari,2024-03-19,2,7.0,6.3
+K.R. Pura,2024-03-19,66,32.0,31.1
+Basavanagudi,2024-03-19,12,13.6,15.3
+Chamarajpet,2024-03-19,18,29.7,22.2
+Cubbon Park,2024-03-19,23,20.6,19.8
+Halasur,2024-03-19,29,19.8,17.8
+Chikkajala,2024-03-19,21,40.1,37.9
+Jnanabharathi,2024-03-19,6,4.7,4.4
+Thalagattapura,2024-03-19,0,5.8,5.1
+Jayanagara,2024-03-19,4,22.0,20.1
+HAL Old Airport,2024-03-19,76,156.5,150.6
+Electronic City,2024-03-19,46,25.5,24.4
+Upparpet,2024-03-19,85,146.6,127.0
+Banaswadi,2024-03-19,22,24.5,24.6
+Yelahanka,2024-03-19,5,14.5,12.4
+V.V.Puram (C.Pet),2024-03-19,6,18.8,17.9
+City Market,2024-03-19,125,131.2,139.8
+Hulimavu,2024-03-19,12,33.7,32.0
+Byatarayanapura,2024-03-19,8,24.1,23.8
+Wilson Garden,2024-03-19,7,17.2,15.3
+Devanahalli Airport,2024-03-19,0,7.5,6.4
+High ground,2024-03-19,3,18.7,17.0
+K.S. Layout,2024-03-19,1,8.2,7.4
+Mico Layout,2024-03-19,16,15.2,14.3
+Bellandur,2024-03-19,15,23.5,25.3
+Hebbala,2024-03-19,35,22.6,21.7
+Peenya,2024-03-19,3,5.8,5.2
+Jeevanbheemanagar,2024-03-19,24,37.4,35.7
+Rajajinagar,2024-03-19,41,51.2,46.8
+Ashok Nagar,2024-03-19,1,14.5,18.6
+No Police Station,2024-03-19,0,2.1,2.6
+Yeshwanthpura,2024-03-19,1,17.9,15.3
+Hennuru,2024-03-19,0,3.0,3.2
+Halasuru Gate,2024-03-19,71,39.4,52.7
+K.G. Halli,2024-03-19,2,3.8,3.9
+Kengeri,2024-03-19,0,3.3,3.7
+Malleshwaram,2024-03-19,183,142.8,131.3
+Whitefield,2024-03-19,20,18.5,15.8
+Vijayanagara,2024-03-19,76,109.9,110.7
+Madiwala,2024-03-19,16,12.8,13.2
+Chikkabanavara,2024-03-19,1,5.8,6.0
+R.T. Nagar,2024-03-19,9,6.8,7.3
+Pulikeshinagar(F.Town),2024-03-19,7,27.0,24.9
+Mahadevapura,2024-03-19,32,42.9,47.9
+Sheshadripuram,2024-03-19,9,24.5,24.0
+Shivajinagar,2024-03-19,79,152.9,121.8
+J.P. Nagar,2024-03-19,8,19.0,20.5
+Kodigehalli,2024-03-19,139,65.3,83.9
+Adugodi,2024-03-19,46,32.6,30.4
+Kamakshipalya,2024-03-19,12,12.4,11.4
+Magadi Road,2024-03-19,13,41.9,44.0
+Sadashivanagar,2024-03-19,5,6.1,5.2
+Jalahalli,2024-03-19,8,5.3,5.1
+HSR Layout,2024-03-19,48,15.5,16.8
+Cubbon Park,2024-03-20,15,22.5,22.9
+K.S. Layout,2024-03-20,8,8.2,7.4
+Peenya,2024-03-20,8,5.5,4.8
+Mahadevapura,2024-03-20,32,42.5,45.1
+Chikkajala,2024-03-20,48,35.5,35.2
+Halasuru Gate,2024-03-20,41,49.2,51.4
+Madiwala,2024-03-20,24,10.9,12.2
+J.P. Nagar,2024-03-20,3,15.0,15.8
+Yelahanka,2024-03-20,47,14.7,13.3
+Adugodi,2024-03-20,10,37.4,43.9
+Kamakshipalya,2024-03-20,5,12.2,12.7
+Vijayanagara,2024-03-20,89,84.5,89.8
+Thalagattapura,2024-03-20,0,5.7,4.9
+Kodigehalli,2024-03-20,71,73.5,71.4
+High ground,2024-03-20,4,12.5,14.0
+HSR Layout,2024-03-20,16,21.4,20.5
+Ashok Nagar,2024-03-20,30,14.6,18.1
+Devanahalli Airport,2024-03-20,5,5.2,5.0
+Electronic City,2024-03-20,32,30.2,32.0
+Magadi Road,2024-03-20,29,40.3,40.1
+Jalahalli,2024-03-20,0,5.8,6.4
+Jayanagara,2024-03-20,4,19.1,16.0
+Rajajinagar,2024-03-20,43,51.5,47.3
+Hebbala,2024-03-20,21,24.5,24.6
+Wilson Garden,2024-03-20,15,17.3,15.3
+Basavanagudi,2024-03-20,26,14.7,16.0
+K.G. Halli,2024-03-20,1,3.8,3.9
+Kengeri,2024-03-20,1,2.8,3.0
+Bellandur,2024-03-20,56,21.4,23.8
+Malleshwaram,2024-03-20,87,141.1,130.2
+Hennuru,2024-03-20,2,3.0,3.2
+Mico Layout,2024-03-20,20,14.7,14.0
+Chikkabanavara,2024-03-20,4,5.8,5.5
+Sheshadripuram,2024-03-20,8,23.8,24.4
+R.T. Nagar,2024-03-20,6,6.9,7.3
+No Police Station,2024-03-20,0,2.1,2.5
+Yeshwanthpura,2024-03-20,11,17.4,14.2
+HAL Old Airport,2024-03-20,81,123.9,138.4
+Jnanabharathi,2024-03-20,4,4.7,4.9
+Banashankari,2024-03-20,4,6.1,5.3
+Chamarajpet,2024-03-20,28,29.3,25.1
+City Market,2024-03-20,125,138.0,112.7
+Upparpet,2024-03-20,40,135.7,139.6
+K.R. Pura,2024-03-20,59,40.7,41.0
+Halasur,2024-03-20,10,17.3,19.7
+Sadashivanagar,2024-03-20,3,6.4,6.1
+Whitefield,2024-03-20,16,18.8,16.6
+Byatarayanapura,2024-03-20,9,23.2,23.6
+Shivajinagar,2024-03-20,61,121.2,111.9
+Hulimavu,2024-03-20,11,28.5,22.6
+Banaswadi,2024-03-20,24,25.5,27.2
+Jeevanbheemanagar,2024-03-20,33,36.3,35.5
+Pulikeshinagar(F.Town),2024-03-20,33,26.7,26.7
+V.V.Puram (C.Pet),2024-03-20,6,17.2,15.5
+Wilson Garden,2024-03-21,26,17.5,18.0
+Sheshadripuram,2024-03-21,41,22.9,21.6
+Chikkajala,2024-03-21,34,41.2,32.6
+Mico Layout,2024-03-21,26,14.9,14.5
+Thalagattapura,2024-03-21,7,5.5,4.6
+Chamarajpet,2024-03-21,17,30.4,32.4
+Chikkabanavara,2024-03-21,2,5.4,5.1
+Hennuru,2024-03-21,1,3.2,3.2
+Yelahanka,2024-03-21,4,18.0,16.2
+Cubbon Park,2024-03-21,12,21.2,19.4
+K.S. Layout,2024-03-21,12,8.2,8.6
+High ground,2024-03-21,15,12.6,13.8
+Basavanagudi,2024-03-21,3,15.1,18.3
+HAL Old Airport,2024-03-21,223,123.4,138.5
+Jnanabharathi,2024-03-21,2,4.8,4.8
+Byatarayanapura,2024-03-21,28,23.6,24.1
+V.V.Puram (C.Pet),2024-03-21,1,15.1,13.2
+Jayanagara,2024-03-21,10,20.4,16.9
+Banaswadi,2024-03-21,14,27.0,27.5
+Electronic City,2024-03-21,32,30.6,29.6
+Mahadevapura,2024-03-21,18,42.0,42.8
+Bellandur,2024-03-21,22,35.3,33.5
+HSR Layout,2024-03-21,28,19.0,19.4
+Ashok Nagar,2024-03-21,6,16.1,21.1
+Halasuru Gate,2024-03-21,59,42.4,44.8
+City Market,2024-03-21,42,138.6,102.2
+Whitefield,2024-03-21,15,18.0,16.4
+Pulikeshinagar(F.Town),2024-03-21,10,28.8,28.2
+Shivajinagar,2024-03-21,74,116.3,109.4
+Hulimavu,2024-03-21,11,24.5,21.8
+J.P. Nagar,2024-03-21,12,14.7,14.1
+Sadashivanagar,2024-03-21,8,6.4,6.0
+Halasur,2024-03-21,18,15.4,17.0
+Kamakshipalya,2024-03-21,0,12.5,11.3
+K.R. Pura,2024-03-21,48,40.9,39.9
+Upparpet,2024-03-21,134,135.0,161.5
+Banashankari,2024-03-21,0,5.4,5.0
+Jeevanbheemanagar,2024-03-21,29,37.2,31.5
+Vijayanagara,2024-03-21,71,89.4,94.2
+Kengeri,2024-03-21,1,3.0,3.0
+Kodigehalli,2024-03-21,58,72.5,73.6
+Adugodi,2024-03-21,48,25.7,19.8
+Devanahalli Airport,2024-03-21,24,5.2,4.9
+Rajajinagar,2024-03-21,98,53.7,51.4
+Jalahalli,2024-03-21,2,4.8,4.3
+R.T. Nagar,2024-03-21,6,6.7,6.4
+Peenya,2024-03-21,2,6.0,6.2
+Magadi Road,2024-03-21,35,41.5,42.5
+Hebbala,2024-03-21,5,23.0,22.9
+Yeshwanthpura,2024-03-21,2,14.8,15.7
+K.G. Halli,2024-03-21,2,3.8,3.9
+No Police Station,2024-03-21,1,2.1,2.5
+Malleshwaram,2024-03-21,88,124.7,115.7
+Madiwala,2024-03-21,16,11.8,13.9
+Halasur,2024-03-22,45,16.5,16.5
+Jeevanbheemanagar,2024-03-22,52,35.7,29.9
+High ground,2024-03-22,13,13.0,14.2
+Chikkajala,2024-03-22,55,34.1,32.8
+No Police Station,2024-03-22,1,2.2,2.5
+Hulimavu,2024-03-22,41,24.9,19.6
+Pulikeshinagar(F.Town),2024-03-22,56,24.5,23.4
+Rajajinagar,2024-03-22,43,69.3,53.4
+Devanahalli Airport,2024-03-22,9,8.0,9.1
+Cubbon Park,2024-03-22,1,19.9,19.6
+Jalahalli,2024-03-22,0,4.9,4.5
+K.G. Halli,2024-03-22,10,3.0,2.9
+Kengeri,2024-03-22,4,3.5,3.2
+Malleshwaram,2024-03-22,126,126.8,117.1
+Hebbala,2024-03-22,8,20.5,19.8
+Yeshwanthpura,2024-03-22,1,14.4,11.7
+Magadi Road,2024-03-22,106,39.5,35.3
+R.T. Nagar,2024-03-22,1,6.7,6.2
+Mico Layout,2024-03-22,25,16.6,16.7
+Sheshadripuram,2024-03-22,28,26.5,26.3
+Hennuru,2024-03-22,1,3.3,3.1
+Basavanagudi,2024-03-22,1,13.5,15.0
+Jayanagara,2024-03-22,10,20.0,17.8
+Electronic City,2024-03-22,4,34.1,30.7
+Halasuru Gate,2024-03-22,17,46.2,46.4
+V.V.Puram (C.Pet),2024-03-22,1,14.3,12.5
+HAL Old Airport,2024-03-22,128,157.0,185.2
+Wilson Garden,2024-03-22,12,17.9,18.2
+Banaswadi,2024-03-22,43,24.6,23.3
+Jnanabharathi,2024-03-22,0,4.6,4.3
+Chamarajpet,2024-03-22,14,27.4,25.0
+City Market,2024-03-22,58,116.1,106.8
+Kodigehalli,2024-03-22,75,75.7,76.6
+Chikkabanavara,2024-03-22,4,5.4,4.8
+Ashok Nagar,2024-03-22,5,13.9,18.0
+Mahadevapura,2024-03-22,37,41.6,42.2
+Thalagattapura,2024-03-22,8,6.1,5.6
+K.S. Layout,2024-03-22,1,10.2,9.0
+Yelahanka,2024-03-22,10,14.9,12.6
+Madiwala,2024-03-22,10,12.2,12.1
+Peenya,2024-03-22,2,5.6,4.8
+Adugodi,2024-03-22,16,31.9,31.3
+Vijayanagara,2024-03-22,24,83.2,89.8
+J.P. Nagar,2024-03-22,3,14.9,16.5
+HSR Layout,2024-03-22,23,21.5,22.4
+Bellandur,2024-03-22,20,23.8,25.2
+Banashankari,2024-03-22,5,4.9,4.3
+Kamakshipalya,2024-03-22,3,10.9,10.8
+Upparpet,2024-03-22,157,136.2,146.2
+Whitefield,2024-03-22,10,17.1,15.7
+Sadashivanagar,2024-03-22,8,6.5,7.0
+Shivajinagar,2024-03-22,53,116.9,95.8
+Byatarayanapura,2024-03-22,3,28.4,27.8
+K.R. Pura,2024-03-22,50,43.3,46.6
+Magadi Road,2024-03-23,176,62.5,58.7
+Ashok Nagar,2024-03-23,3,15.6,17.7
+High ground,2024-03-23,3,14.1,13.7
+Upparpet,2024-03-23,268,178.1,195.5
+Halasuru Gate,2024-03-23,11,38.6,38.2
+Hennuru,2024-03-23,2,3.2,3.1
+Adugodi,2024-03-23,17,26.6,24.5
+Vijayanagara,2024-03-23,14,128.4,101.1
+Hebbala,2024-03-23,22,20.9,20.6
+Yeshwanthpura,2024-03-23,49,13.4,11.9
+V.V.Puram (C.Pet),2024-03-23,3,15.2,12.5
+Mahadevapura,2024-03-23,29,43.0,44.6
+Jayanagara,2024-03-23,13,20.0,17.8
+Devanahalli Airport,2024-03-23,10,7.0,7.0
+Byatarayanapura,2024-03-23,11,20.5,21.1
+Sadashivanagar,2024-03-23,38,6.2,6.3
+Madiwala,2024-03-23,18,11.6,12.3
+J.P. Nagar,2024-03-23,9,14.1,13.1
+Pulikeshinagar(F.Town),2024-03-23,34,31.1,34.8
+Banashankari,2024-03-23,2,4.8,4.2
+Jeevanbheemanagar,2024-03-23,29,42.8,40.4
+Jnanabharathi,2024-03-23,5,4.6,4.3
+Sheshadripuram,2024-03-23,16,24.6,22.1
+K.G. Halli,2024-03-23,0,5.4,5.4
+Kengeri,2024-03-23,1,2.3,2.8
+Yelahanka,2024-03-23,9,14.6,15.6
+City Market,2024-03-23,63,102.9,83.2
+R.T. Nagar,2024-03-23,6,6.5,5.7
+Mico Layout,2024-03-23,9,21.2,21.0
+Shivajinagar,2024-03-23,88,114.6,90.0
+Basavanagudi,2024-03-23,20,13.4,15.0
+Electronic City,2024-03-23,3,25.8,25.0
+Rajajinagar,2024-03-23,101,50.7,41.2
+Chikkabanavara,2024-03-23,2,5.2,4.7
+Wilson Garden,2024-03-23,18,17.5,18.4
+HSR Layout,2024-03-23,22,23.5,22.8
+Kodigehalli,2024-03-23,76,76.1,72.4
+Jalahalli,2024-03-23,2,4.7,4.0
+Hulimavu,2024-03-23,25,28.1,28.2
+Thalagattapura,2024-03-23,2,6.0,6.0
+K.R. Pura,2024-03-23,23,44.8,43.9
+Malleshwaram,2024-03-23,71,135.8,109.4
+HAL Old Airport,2024-03-23,75,129.6,123.5
+Bellandur,2024-03-23,23,22.5,22.0
+Chamarajpet,2024-03-23,4,26.5,25.1
+Banaswadi,2024-03-23,24,28.1,29.0
+Peenya,2024-03-23,2,5.5,4.8
+No Police Station,2024-03-23,0,2.2,2.5
+Cubbon Park,2024-03-23,5,18.9,17.6
+Kamakshipalya,2024-03-23,4,10.1,10.1
+K.S. Layout,2024-03-23,7,7.5,6.4
+Whitefield,2024-03-23,16,17.5,16.1
+Halasur,2024-03-23,16,21.7,24.6
+Chikkajala,2024-03-23,44,38.7,38.9
+Chamarajpet,2024-03-24,19,24.7,20.3
+Basavanagudi,2024-03-24,19,16.4,17.5
+Mico Layout,2024-03-24,27,19.0,17.8
+Peenya,2024-03-24,14,5.4,4.8
+City Market,2024-03-24,93,104.7,97.0
+R.T. Nagar,2024-03-24,2,6.8,6.3
+HSR Layout,2024-03-24,23,23.6,22.5
+Adugodi,2024-03-24,75,26.2,19.6
+Shivajinagar,2024-03-24,121,168.7,184.3
+K.S. Layout,2024-03-24,3,8.2,7.1
+Banaswadi,2024-03-24,66,24.0,25.1
+Rajajinagar,2024-03-24,37,75.2,97.7
+Halasuru Gate,2024-03-24,42,37.4,37.1
+Electronic City,2024-03-24,19,25.4,30.3
+V.V.Puram (C.Pet),2024-03-24,2,15.0,12.5
+Ashok Nagar,2024-03-24,0,15.8,19.4
+Cubbon Park,2024-03-24,18,18.5,17.0
+Kodigehalli,2024-03-24,164,77.0,73.1
+No Police Station,2024-03-24,2,2.1,2.6
+Jalahalli,2024-03-24,3,4.8,4.2
+Wilson Garden,2024-03-24,29,17.5,15.5
+Malleshwaram,2024-03-24,192,144.0,170.4
+Jnanabharathi,2024-03-24,1,4.9,4.7
+Hennuru,2024-03-24,11,3.2,3.3
+Magadi Road,2024-03-24,159,87.3,96.0
+HAL Old Airport,2024-03-24,24,115.1,130.7
+Yeshwanthpura,2024-03-24,86,17.0,14.7
+Sadashivanagar,2024-03-24,17,10.3,12.5
+Mahadevapura,2024-03-24,67,39.1,40.0
+K.R. Pura,2024-03-24,65,41.8,41.0
+Bellandur,2024-03-24,29,26.4,29.4
+Thalagattapura,2024-03-24,8,5.8,4.9
+Kamakshipalya,2024-03-24,4,9.8,9.4
+Byatarayanapura,2024-03-24,59,20.3,21.0
+Madiwala,2024-03-24,14,13.7,13.3
+Chikkajala,2024-03-24,41,38.6,39.7
+J.P. Nagar,2024-03-24,2,11.2,12.0
+Banashankari,2024-03-24,1,4.5,4.9
+Pulikeshinagar(F.Town),2024-03-24,23,28.5,28.1
+Halasur,2024-03-24,33,19.5,19.8
+Chikkabanavara,2024-03-24,2,5.2,4.8
+Jeevanbheemanagar,2024-03-24,49,37.8,36.7
+Vijayanagara,2024-03-24,75,134.4,119.2
+Yelahanka,2024-03-24,10,15.6,13.7
+Sheshadripuram,2024-03-24,21,23.4,22.3
+Upparpet,2024-03-24,236,158.8,102.8
+Hebbala,2024-03-24,7,20.1,21.2
+Kengeri,2024-03-24,0,2.6,2.9
+High ground,2024-03-24,28,13.9,13.5
+Hulimavu,2024-03-24,6,26.6,25.9
+K.G. Halli,2024-03-24,1,3.5,3.7
+Whitefield,2024-03-24,3,16.5,13.5
+Devanahalli Airport,2024-03-24,10,8.5,8.1
+Jayanagara,2024-03-24,8,15.5,23.2
+City Market,2024-03-25,33,92.4,89.8
+Sadashivanagar,2024-03-25,11,7.9,6.8
+Jeevanbheemanagar,2024-03-25,6,31.3,24.6
+Banaswadi,2024-03-25,63,32.4,24.3
+Rajajinagar,2024-03-25,2,40.2,27.2
+Yelahanka,2024-03-25,6,14.5,12.0
+Kengeri,2024-03-25,1,2.0,1.5
+V.V.Puram (C.Pet),2024-03-25,13,9.0,6.5
+No Police Station,2024-03-25,8,2.1,1.4
+Cubbon Park,2024-03-25,23,14.4,13.8
+K.S. Layout,2024-03-25,6,6.1,4.9
+Peenya,2024-03-25,2,6.1,5.1
+Vijayanagara,2024-03-25,52,90.2,65.4
+Whitefield,2024-03-25,11,13.0,10.6
+Bellandur,2024-03-25,14,17.6,15.8
+Kamakshipalya,2024-03-25,4,7.9,6.2
+K.R. Pura,2024-03-25,22,36.0,32.4
+Byatarayanapura,2024-03-25,4,23.9,16.6
+Pulikeshinagar(F.Town),2024-03-25,2,15.6,16.3
+Wilson Garden,2024-03-25,80,13.3,12.7
+Chikkabanavara,2024-03-25,1,5.0,3.6
+K.G. Halli,2024-03-25,0,3.4,2.4
+Hebbala,2024-03-25,11,13.3,14.0
+Adugodi,2024-03-25,31,38.8,30.4
+Yeshwanthpura,2024-03-25,2,36.6,29.9
+Magadi Road,2024-03-25,112,68.5,50.2
+Mico Layout,2024-03-25,4,13.1,12.8
+R.T. Nagar,2024-03-25,3,6.8,4.3
+Basavanagudi,2024-03-25,8,14.6,12.0
+Hennuru,2024-03-25,0,4.6,3.2
+Halasuru Gate,2024-03-25,9,36.4,29.5
+Electronic City,2024-03-25,15,14.4,13.4
+Devanahalli Airport,2024-03-25,3,7.2,8.2
+HAL Old Airport,2024-03-25,80,96.1,97.9
+Jnanabharathi,2024-03-25,6,4.3,2.8
+Chamarajpet,2024-03-25,6,16.6,15.9
+Sheshadripuram,2024-03-25,21,16.2,14.8
+Jalahalli,2024-03-25,7,4.6,2.7
+Banashankari,2024-03-25,0,3.9,2.3
+J.P. Nagar,2024-03-25,1,9.3,9.1
+Madiwala,2024-03-25,10,11.5,11.6
+Thalagattapura,2024-03-25,4,5.4,4.4
+HSR Layout,2024-03-25,19,17.7,16.5
+Mahadevapura,2024-03-25,27,34.9,30.4
+Chikkajala,2024-03-25,14,29.0,24.3
+Shivajinagar,2024-03-25,139,148.1,161.5
+High ground,2024-03-25,6,14.8,9.2
+Upparpet,2024-03-25,181,185.4,178.0
+Jayanagara,2024-03-25,10,13.4,11.6
+Malleshwaram,2024-03-25,120,158.5,123.1
+Kodigehalli,2024-03-25,47,73.9,51.1
+Hulimavu,2024-03-25,9,16.5,15.3
+Halasur,2024-03-25,2,15.1,12.8
+Ashok Nagar,2024-03-25,3,14.4,14.3
+Hebbala,2024-03-26,11,19.6,20.3
+Upparpet,2024-03-26,150,151.5,163.0
+Adugodi,2024-03-26,42,29.6,25.1
+Kengeri,2024-03-26,0,2.1,3.5
+Magadi Road,2024-03-26,76,70.5,77.2
+Electronic City,2024-03-26,34,24.1,23.7
+HSR Layout,2024-03-26,16,22.1,24.2
+Ashok Nagar,2024-03-26,17,15.7,17.4
+Mico Layout,2024-03-26,16,17.9,15.8
+V.V.Puram (C.Pet),2024-03-26,31,10.9,10.4
+Kodigehalli,2024-03-26,21,80.5,72.9
+R.T. Nagar,2024-03-26,3,7.3,6.2
+Shivajinagar,2024-03-26,127,137.9,138.3
+Halasuru Gate,2024-03-26,5,36.1,36.9
+Basavanagudi,2024-03-26,38,15.8,17.0
+Hennuru,2024-03-26,2,3.8,4.5
+HAL Old Airport,2024-03-26,44,135.2,169.5
+Chikkabanavara,2024-03-26,0,5.1,5.6
+K.G. Halli,2024-03-26,4,3.6,4.2
+No Police Station,2024-03-26,1,2.3,4.5
+Hulimavu,2024-03-26,1,23.7,21.3
+Cubbon Park,2024-03-26,14,19.4,20.8
+K.S. Layout,2024-03-26,3,7.8,7.9
+Halasur,2024-03-26,20,20.5,21.6
+Peenya,2024-03-26,2,5.5,5.8
+Vijayanagara,2024-03-26,32,130.1,114.4
+Whitefield,2024-03-26,17,14.8,14.3
+High ground,2024-03-26,2,13.3,14.8
+Chikkajala,2024-03-26,7,35.1,35.6
+Bellandur,2024-03-26,80,24.4,24.2
+Kamakshipalya,2024-03-26,22,8.8,8.7
+K.R. Pura,2024-03-26,51,40.4,38.4
+Thalagattapura,2024-03-26,4,5.4,5.6
+Madiwala,2024-03-26,15,14.5,16.7
+Byatarayanapura,2024-03-26,18,21.1,21.8
+Banashankari,2024-03-26,1,4.1,4.5
+Pulikeshinagar(F.Town),2024-03-26,14,24.9,24.7
+J.P. Nagar,2024-03-26,19,9.0,9.4
+Devanahalli Airport,2024-03-26,22,7.2,7.3
+Mahadevapura,2024-03-26,56,35.4,36.1
+Jalahalli,2024-03-26,1,5.4,5.5
+Yeshwanthpura,2024-03-26,14,18.5,16.8
+Yelahanka,2024-03-26,3,14.8,14.3
+Jayanagara,2024-03-26,35,14.1,16.6
+Chamarajpet,2024-03-26,10,23.5,23.8
+Malleshwaram,2024-03-26,53,146.0,140.4
+Sadashivanagar,2024-03-26,22,9.2,9.8
+Banaswadi,2024-03-26,31,34.2,36.4
+City Market,2024-03-26,246,106.5,162.7
+Sheshadripuram,2024-03-26,8,23.6,24.3
+Rajajinagar,2024-03-26,93,50.7,57.7
+Jnanabharathi,2024-03-26,7,4.8,5.5
+Jeevanbheemanagar,2024-03-26,31,36.4,33.1
+Wilson Garden,2024-03-26,12,38.8,38.2
+Wilson Garden,2024-03-27,46,20.7,20.8
+City Market,2024-03-27,147,134.5,129.6
+Jayanagara,2024-03-27,43,15.9,17.5
+HSR Layout,2024-03-27,34,20.4,21.4
+Pulikeshinagar(F.Town),2024-03-27,12,25.7,26.9
+Kengeri,2024-03-27,0,2.1,3.4
+Mico Layout,2024-03-27,14,18.5,16.8
+K.S. Layout,2024-03-27,5,7.6,7.2
+Banashankari,2024-03-27,6,3.9,4.5
+Chikkabanavara,2024-03-27,4,4.9,5.5
+Halasur,2024-03-27,1,20.0,21.7
+HAL Old Airport,2024-03-27,157,151.9,175.1
+Yeshwanthpura,2024-03-27,25,19.6,18.3
+High ground,2024-03-27,47,13.5,14.5
+Byatarayanapura,2024-03-27,3,21.7,23.1
+Adugodi,2024-03-27,30,30.6,29.1
+Magadi Road,2024-03-27,99,66.0,62.8
+Vijayanagara,2024-03-27,19,219.5,158.4
+J.P. Nagar,2024-03-27,4,10.7,12.2
+Banaswadi,2024-03-27,13,32.3,32.1
+Sheshadripuram,2024-03-27,29,21.9,21.5
+Hebbala,2024-03-27,18,18.9,18.9
+Peenya,2024-03-27,4,5.3,5.6
+Devanahalli Airport,2024-03-27,3,9.5,11.5
+Yelahanka,2024-03-27,11,14.4,17.4
+Upparpet,2024-03-27,180,123.4,117.9
+K.G. Halli,2024-03-27,0,3.7,4.4
+Cubbon Park,2024-03-27,4,19.0,18.8
+Jnanabharathi,2024-03-27,7,5.0,5.5
+Thalagattapura,2024-03-27,1,5.5,5.8
+V.V.Puram (C.Pet),2024-03-27,36,11.8,13.6
+Mahadevapura,2024-03-27,23,43.2,44.6
+Halasuru Gate,2024-03-27,20,33.8,32.3
+No Police Station,2024-03-27,1,2.0,3.2
+Kamakshipalya,2024-03-27,13,10.4,12.3
+Hulimavu,2024-03-27,19,22.6,20.6
+Shivajinagar,2024-03-27,340,129.9,137.0
+Bellandur,2024-03-27,38,42.3,39.6
+Jalahalli,2024-03-27,3,4.3,5.2
+Hennuru,2024-03-27,0,4.0,4.6
+Malleshwaram,2024-03-27,110,136.2,179.6
+Kodigehalli,2024-03-27,56,68.3,69.7
+Ashok Nagar,2024-03-27,17,16.9,20.8
+Sadashivanagar,2024-03-27,33,14.2,13.8
+Chamarajpet,2024-03-27,24,22.0,21.9
+Chikkajala,2024-03-27,9,36.5,37.7
+Electronic City,2024-03-27,12,27.2,27.9
+Basavanagudi,2024-03-27,20,17.3,21.7
+Whitefield,2024-03-27,8,14.6,14.3
+Madiwala,2024-03-27,4,12.5,13.7
+Rajajinagar,2024-03-27,75,59.3,65.8
+Jeevanbheemanagar,2024-03-27,16,37.3,32.9
+R.T. Nagar,2024-03-27,8,6.1,5.8
+K.R. Pura,2024-03-27,36,44.5,41.3
+Devanahalli Airport,2024-03-28,4,8.3,7.6
+Bellandur,2024-03-28,28,29.4,33.4
+K.G. Halli,2024-03-28,3,3.7,4.2
+Sadashivanagar,2024-03-28,10,17.6,15.0
+Whitefield,2024-03-28,4,13.5,13.9
+Banaswadi,2024-03-28,49,25.9,26.7
+Vijayanagara,2024-03-28,41,227.9,142.8
+Byatarayanapura,2024-03-28,30,21.1,22.1
+Pulikeshinagar(F.Town),2024-03-28,30,22.4,23.6
+Kamakshipalya,2024-03-28,7,13.5,12.2
+K.R. Pura,2024-03-28,24,40.9,39.3
+Chamarajpet,2024-03-28,25,22.6,23.8
+Banashankari,2024-03-28,12,4.4,5.6
+Wilson Garden,2024-03-28,57,28.2,24.6
+High ground,2024-03-28,36,21.8,19.9
+Jeevanbheemanagar,2024-03-28,80,35.3,30.8
+Thalagattapura,2024-03-28,11,4.9,5.1
+No Police Station,2024-03-28,0,2.1,3.1
+Sheshadripuram,2024-03-28,25,24.5,24.7
+Shivajinagar,2024-03-28,379,142.7,130.9
+Cubbon Park,2024-03-28,59,18.6,17.5
+J.P. Nagar,2024-03-28,21,10.1,10.8
+Rajajinagar,2024-03-28,66,67.8,63.1
+R.T. Nagar,2024-03-28,20,7.1,7.3
+Jayanagara,2024-03-28,22,17.5,20.6
+Basavanagudi,2024-03-28,27,17.5,17.1
+Malleshwaram,2024-03-28,87,131.3,192.3
+Chikkajala,2024-03-28,19,33.7,36.4
+City Market,2024-03-28,163,106.1,115.1
+Hulimavu,2024-03-28,14,18.1,17.1
+Hennuru,2024-03-28,0,3.8,4.4
+Halasuru Gate,2024-03-28,13,33.5,33.9
+HAL Old Airport,2024-03-28,223,191.8,236.4
+Ashok Nagar,2024-03-28,9,16.4,19.4
+V.V.Puram (C.Pet),2024-03-28,4,13.9,14.7
+Jalahalli,2024-03-28,2,4.6,5.0
+Electronic City,2024-03-28,38,24.4,24.2
+Jnanabharathi,2024-03-28,1,5.1,5.7
+Kodigehalli,2024-03-28,61,64.1,66.6
+Mico Layout,2024-03-28,13,18.2,16.8
+Madiwala,2024-03-28,5,11.1,11.5
+Hebbala,2024-03-28,13,19.3,18.3
+K.S. Layout,2024-03-28,10,6.3,6.2
+Kengeri,2024-03-28,26,2.1,3.3
+Upparpet,2024-03-28,156,165.5,175.2
+Yeshwanthpura,2024-03-28,11,21.4,22.1
+Halasur,2024-03-28,9,19.0,19.6
+Yelahanka,2024-03-28,3,13.5,16.1
+Adugodi,2024-03-28,16,31.8,29.0
+Peenya,2024-03-28,2,4.7,4.9
+Magadi Road,2024-03-28,118,71.1,72.0
+Chikkabanavara,2024-03-28,0,4.3,5.1
+HSR Layout,2024-03-28,13,27.3,28.5
+Mahadevapura,2024-03-28,54,35.0,34.7
+K.S. Layout,2024-03-29,8,6.9,6.6
+Vijayanagara,2024-03-29,94,239.3,156.6
+Peenya,2024-03-29,9,4.8,4.2
+No Police Station,2024-03-29,1,2.0,2.1
+High ground,2024-03-29,7,20.8,19.3
+Banaswadi,2024-03-29,22,38.9,43.2
+Jayanagara,2024-03-29,29,17.6,18.4
+Sadashivanagar,2024-03-29,20,16.4,12.1
+Cubbon Park,2024-03-29,9,22.6,22.2
+Mahadevapura,2024-03-29,18,47.5,45.8
+Hulimavu,2024-03-29,9,17.9,15.5
+Madiwala,2024-03-29,2,10.8,10.2
+Halasur,2024-03-29,3,19.5,17.7
+HAL Old Airport,2024-03-29,69,170.2,198.5
+Whitefield,2024-03-29,2,12.9,11.3
+Jnanabharathi,2024-03-29,0,4.7,3.6
+Bellandur,2024-03-29,39,29.5,29.6
+Yeshwanthpura,2024-03-29,1,20.4,15.8
+Upparpet,2024-03-29,180,168.4,183.1
+Malleshwaram,2024-03-29,115,132.2,196.7
+Kengeri,2024-03-29,7,11.9,11.5
+City Market,2024-03-29,119,137.8,119.7
+Mico Layout,2024-03-29,15,18.5,16.1
+Rajajinagar,2024-03-29,110,58.9,60.5
+Shivajinagar,2024-03-29,213,152.4,105.6
+R.T. Nagar,2024-03-29,8,7.9,6.9
+Basavanagudi,2024-03-29,40,22.1,19.5
+Chikkajala,2024-03-29,30,31.9,31.6
+Kodigehalli,2024-03-29,53,65.3,56.1
+Hennuru,2024-03-29,0,3.7,3.0
+Halasuru Gate,2024-03-29,40,32.8,30.9
+Jalahalli,2024-03-29,11,4.5,4.0
+Ashok Nagar,2024-03-29,10,14.6,18.1
+V.V.Puram (C.Pet),2024-03-29,10,13.0,8.8
+Adugodi,2024-03-29,12,27.5,21.6
+Thalagattapura,2024-03-29,12,5.8,6.2
+Sheshadripuram,2024-03-29,7,23.8,23.4
+Chikkabanavara,2024-03-29,2,4.1,3.0
+Kamakshipalya,2024-03-29,1,10.1,8.8
+K.R. Pura,2024-03-29,21,38.5,34.3
+Chamarajpet,2024-03-29,1,23.4,24.0
+Jeevanbheemanagar,2024-03-29,10,45.9,41.3
+Wilson Garden,2024-03-29,51,36.5,33.0
+Pulikeshinagar(F.Town),2024-03-29,19,25.5,28.4
+Byatarayanapura,2024-03-29,1,24.6,26.1
+Magadi Road,2024-03-29,47,73.8,66.3
+Banashankari,2024-03-29,3,6.8,5.7
+K.G. Halli,2024-03-29,0,4.4,3.1
+J.P. Nagar,2024-03-29,17,11.1,11.6
+HSR Layout,2024-03-29,44,22.9,23.5
+Yelahanka,2024-03-29,1,12.7,12.8
+Electronic City,2024-03-29,10,28.4,30.5
+Hebbala,2024-03-29,8,19.6,17.3
+Devanahalli Airport,2024-03-29,0,7.5,6.4
+Whitefield,2024-03-30,5,12.2,11.7
+Wilson Garden,2024-03-30,77,42.1,33.9
+Yeshwanthpura,2024-03-30,20,20.1,15.8
+Yelahanka,2024-03-30,17,12.2,9.6
+Jnanabharathi,2024-03-30,3,4.7,3.6
+Byatarayanapura,2024-03-30,29,20.4,17.9
+Devanahalli Airport,2024-03-30,5,6.2,5.1
+Electronic City,2024-03-30,22,25.1,23.4
+Banaswadi,2024-03-30,25,34.4,27.4
+Thalagattapura,2024-03-30,11,5.7,6.3
+Kamakshipalya,2024-03-30,6,9.5,8.3
+Mahadevapura,2024-03-30,36,37.0,36.2
+Ashok Nagar,2024-03-30,15,15.7,18.3
+Jayanagara,2024-03-30,80,22.9,21.9
+R.T. Nagar,2024-03-30,3,8.8,8.4
+Shivajinagar,2024-03-30,353,161.4,136.6
+Adugodi,2024-03-30,35,28.1,21.4
+K.S. Layout,2024-03-30,12,5.6,5.8
+Magadi Road,2024-03-30,78,74.7,42.5
+Hulimavu,2024-03-30,22,17.9,15.6
+HSR Layout,2024-03-30,16,29.7,31.5
+Jalahalli,2024-03-30,1,6.9,5.8
+Sheshadripuram,2024-03-30,1,19.0,17.3
+Bellandur,2024-03-30,32,35.7,32.9
+Kodigehalli,2024-03-30,106,65.3,60.6
+HAL Old Airport,2024-03-30,95,134.2,199.1
+Rajajinagar,2024-03-30,60,79.7,73.8
+Madiwala,2024-03-30,3,10.0,10.1
+Chamarajpet,2024-03-30,11,20.8,17.8
+Sadashivanagar,2024-03-30,42,15.7,12.0
+Kengeri,2024-03-30,4,4.1,3.6
+Halasur,2024-03-30,28,18.3,15.8
+Pulikeshinagar(F.Town),2024-03-30,16,20.4,21.0
+J.P. Nagar,2024-03-30,22,11.2,11.0
+Vijayanagara,2024-03-30,36,238.3,216.2
+V.V.Puram (C.Pet),2024-03-30,5,14.5,10.8
+K.G. Halli,2024-03-30,0,2.9,2.3
+City Market,2024-03-30,100,120.8,115.1
+No Police Station,2024-03-30,0,2.1,2.2
+Mico Layout,2024-03-30,46,18.6,16.5
+Malleshwaram,2024-03-30,197,137.8,174.5
+Chikkabanavara,2024-03-30,2,4.0,3.5
+Halasuru Gate,2024-03-30,102,45.5,38.0
+K.R. Pura,2024-03-30,48,35.7,34.8
+Hennuru,2024-03-30,0,3.6,3.0
+Chikkajala,2024-03-30,9,34.4,31.0
+Cubbon Park,2024-03-30,10,20.1,18.0
+Basavanagudi,2024-03-30,55,24.4,24.6
+Peenya,2024-03-30,4,5.7,6.1
+Jeevanbheemanagar,2024-03-30,48,36.5,31.5
+High ground,2024-03-30,27,17.9,16.1
+Hebbala,2024-03-30,12,19.8,17.3
+Banashankari,2024-03-30,16,5.0,4.6
+Upparpet,2024-03-30,259,185.9,168.1
+Hebbala,2024-03-31,9,17.7,16.2
+Rajajinagar,2024-03-31,50,105.7,73.0
+Madiwala,2024-03-31,32,9.7,8.8
+Bellandur,2024-03-31,31,47.3,33.7
+No Police Station,2024-03-31,14,2.1,2.1
+HAL Old Airport,2024-03-31,88,126.4,191.5
+High ground,2024-03-31,12,22.8,20.9
+Hulimavu,2024-03-31,19,20.1,19.1
+R.T. Nagar,2024-03-31,0,9.1,7.0
+Malleshwaram,2024-03-31,322,176.9,157.1
+HSR Layout,2024-03-31,52,23.5,25.2
+Magadi Road,2024-03-31,58,87.0,72.9
+Banashankari,2024-03-31,4,7.2,6.4
+Mahadevapura,2024-03-31,103,52.2,64.8
+Pulikeshinagar(F.Town),2024-03-31,18,19.9,19.6
+Whitefield,2024-03-31,54,11.5,11.5
+Peenya,2024-03-31,7,5.2,4.3
+Ashok Nagar,2024-03-31,9,25.3,24.3
+Halasur,2024-03-31,14,21.8,24.1
+Mico Layout,2024-03-31,41,21.9,28.5
+Hennuru,2024-03-31,3,4.2,2.6
+Halasuru Gate,2024-03-31,64,45.8,63.7
+Sadashivanagar,2024-03-31,47,33.0,21.5
+Yeshwanthpura,2024-03-31,25,21.2,38.7
+Thalagattapura,2024-03-31,9,7.5,7.2
+Electronic City,2024-03-31,57,27.1,31.4
+Banaswadi,2024-03-31,59,47.4,35.4
+Cubbon Park,2024-03-31,24,20.2,21.0
+Upparpet,2024-03-31,217,202.4,213.8
+Jeevanbheemanagar,2024-03-31,48,45.1,43.2
+K.R. Pura,2024-03-31,31,47.4,43.8
+City Market,2024-03-31,116,118.9,95.8
+V.V.Puram (C.Pet),2024-03-31,2,11.6,8.6
+Basavanagudi,2024-03-31,79,30.9,30.2
+Chikkabanavara,2024-03-31,24,4.1,5.3
+K.G. Halli,2024-03-31,2,2.9,2.3
+Vijayanagara,2024-03-31,50,244.1,214.1
+Wilson Garden,2024-03-31,91,62.7,47.4
+Chikkajala,2024-03-31,20,29.9,33.4
+Jnanabharathi,2024-03-31,8,4.8,3.7
+Devanahalli Airport,2024-03-31,1,7.5,8.0
+Kamakshipalya,2024-03-31,5,9.8,8.7
+K.S. Layout,2024-03-31,4,8.1,7.5
+Yelahanka,2024-03-31,0,13.3,13.2
+Kodigehalli,2024-03-31,35,81.0,96.7
+Jalahalli,2024-03-31,8,4.9,4.1
+Kengeri,2024-03-31,4,4.4,3.8
+Sheshadripuram,2024-03-31,46,18.5,17.5
+Chamarajpet,2024-03-31,42,19.9,19.6
+Byatarayanapura,2024-03-31,46,23.6,26.8
+Shivajinagar,2024-03-31,400,174.1,169.0
+Jayanagara,2024-03-31,48,43.1,42.7
+J.P. Nagar,2024-03-31,7,12.5,14.0
+Adugodi,2024-03-31,17,43.1,28.6
+J.P. Nagar,2024-04-01,20,12.4,8.3
+Mico Layout,2024-04-01,32,16.3,15.2
+K.G. Halli,2024-04-01,0,3.0,1.8
+Hebbala,2024-04-01,15,14.3,11.5
+Wilson Garden,2024-04-01,39,56.1,52.9
+Kodigehalli,2024-04-01,80,57.6,56.4
+Bellandur,2024-04-01,9,21.4,19.2
+Basavanagudi,2024-04-01,72,37.6,29.0
+Banashankari,2024-04-01,2,4.9,2.7
+Malleshwaram,2024-04-01,250,151.1,131.7
+Magadi Road,2024-04-01,91,71.9,67.3
+Hulimavu,2024-04-01,5,14.2,11.7
+Jeevanbheemanagar,2024-04-01,16,27.6,17.0
+Kengeri,2024-04-01,0,4.4,3.2
+High ground,2024-04-01,4,15.6,10.0
+Mahadevapura,2024-04-01,16,33.1,29.8
+Banaswadi,2024-04-01,8,31.3,28.9
+Jalahalli,2024-04-01,1,5.6,3.7
+K.S. Layout,2024-04-01,1,5.5,4.3
+Jayanagara,2024-04-01,16,24.7,17.0
+Kamakshipalya,2024-04-01,9,6.4,5.2
+Hennuru,2024-04-01,1,3.4,2.0
+Madiwala,2024-04-01,1,10.3,9.0
+K.R. Pura,2024-04-01,14,28.2,22.8
+Adugodi,2024-04-01,43,18.2,14.3
+R.T. Nagar,2024-04-01,1,6.3,4.5
+HSR Layout,2024-04-01,1,26.7,21.0
+Devanahalli Airport,2024-04-01,1,5.4,3.6
+Cubbon Park,2024-04-01,35,16.3,14.3
+Sheshadripuram,2024-04-01,5,15.0,11.4
+Upparpet,2024-04-01,146,185.0,167.5
+HAL Old Airport,2024-04-01,22,139.7,166.9
+Rajajinagar,2024-04-01,72,75.6,76.8
+Pulikeshinagar(F.Town),2024-04-01,7,14.7,11.5
+Halasur,2024-04-01,6,14.7,11.7
+Shivajinagar,2024-04-01,370,195.1,169.8
+City Market,2024-04-01,78,108.8,80.8
+Yeshwanthpura,2024-04-01,10,14.8,12.3
+Whitefield,2024-04-01,1,16.3,14.6
+Peenya,2024-04-01,0,5.1,3.2
+Electronic City,2024-04-01,28,33.0,17.5
+Yelahanka,2024-04-01,9,12.7,7.7
+No Police Station,2024-04-01,0,3.7,2.5
+Chikkabanavara,2024-04-01,7,6.3,6.3
+Halasuru Gate,2024-04-01,17,28.4,24.1
+Jnanabharathi,2024-04-01,8,5.8,3.7
+V.V.Puram (C.Pet),2024-04-01,2,10.5,6.6
+Vijayanagara,2024-04-01,31,159.0,105.5
+Thalagattapura,2024-04-01,7,5.8,4.9
+Ashok Nagar,2024-04-01,5,16.4,14.3
+Byatarayanapura,2024-04-01,19,17.7,11.5
+Chamarajpet,2024-04-01,5,15.8,13.6
+Sadashivanagar,2024-04-01,19,20.9,23.5
+Chikkajala,2024-04-01,32,20.6,19.6
+Kengeri,2024-04-02,2,4.0,4.3
+Jalahalli,2024-04-02,19,4.7,4.9
+Shivajinagar,2024-04-02,182,197.7,162.3
+Kamakshipalya,2024-04-02,2,7.6,8.5
+Devanahalli Airport,2024-04-02,4,5.7,5.3
+Chamarajpet,2024-04-02,15,18.7,17.9
+Sheshadripuram,2024-04-02,13,18.5,17.1
+Halasuru Gate,2024-04-02,18,34.5,34.7
+Basavanagudi,2024-04-02,47,41.6,45.4
+Chikkabanavara,2024-04-02,14,5.1,5.5
+Vijayanagara,2024-04-02,28,186.5,156.5
+Chikkajala,2024-04-02,14,33.4,35.1
+K.G. Halli,2024-04-02,4,2.9,3.6
+Wilson Garden,2024-04-02,42,34.2,28.8
+V.V.Puram (C.Pet),2024-04-02,12,10.0,9.7
+Jayanagara,2024-04-02,61,28.5,29.1
+Banaswadi,2024-04-02,41,25.1,27.2
+K.R. Pura,2024-04-02,18,35.0,32.4
+Jeevanbheemanagar,2024-04-02,11,38.1,38.4
+Upparpet,2024-04-02,452,169.2,222.8
+Cubbon Park,2024-04-02,25,22.0,23.4
+Thalagattapura,2024-04-02,9,6.0,5.9
+K.S. Layout,2024-04-02,6,5.7,5.5
+City Market,2024-04-02,197,128.4,144.0
+Yeshwanthpura,2024-04-02,16,17.4,16.6
+Yelahanka,2024-04-02,3,13.1,11.5
+Adugodi,2024-04-02,52,29.4,38.1
+Magadi Road,2024-04-02,41,78.1,91.6
+Bellandur,2024-04-02,22,28.8,28.2
+High ground,2024-04-02,7,17.6,17.2
+Pulikeshinagar(F.Town),2024-04-02,19,19.4,19.4
+Mahadevapura,2024-04-02,44,40.0,38.0
+Halasur,2024-04-02,6,18.4,18.0
+Peenya,2024-04-02,13,4.8,4.6
+Hennuru,2024-04-02,0,3.1,3.8
+Whitefield,2024-04-02,9,14.4,13.0
+Byatarayanapura,2024-04-02,7,20.4,21.1
+Malleshwaram,2024-04-02,158,157.4,150.1
+Ashok Nagar,2024-04-02,30,15.9,18.5
+Hebbala,2024-04-02,18,15.5,16.0
+No Police Station,2024-04-02,2,2.4,3.0
+Mico Layout,2024-04-02,26,24.6,23.4
+HSR Layout,2024-04-02,44,25.8,26.2
+Banashankari,2024-04-02,55,5.2,4.9
+Jnanabharathi,2024-04-02,6,5.3,6.1
+Rajajinagar,2024-04-02,63,61.7,59.9
+Madiwala,2024-04-02,6,10.0,9.5
+Electronic City,2024-04-02,37,28.3,28.7
+R.T. Nagar,2024-04-02,3,6.3,6.0
+J.P. Nagar,2024-04-02,4,11.7,11.9
+Sadashivanagar,2024-04-02,37,21.7,23.5
+HAL Old Airport,2024-04-02,104,150.9,218.5
+Kodigehalli,2024-04-02,106,67.9,74.8
+Hulimavu,2024-04-02,1,15.7,13.1
+Hebbala,2024-04-03,5,15.0,15.9
+Yelahanka,2024-04-03,13,11.4,10.0
+Chikkajala,2024-04-03,8,31.9,33.7
+Halasur,2024-04-03,26,17.8,15.4
+Wilson Garden,2024-04-03,25,38.4,28.1
+Halasuru Gate,2024-04-03,38,39.8,39.3
+Chamarajpet,2024-04-03,38,19.6,18.8
+Electronic City,2024-04-03,21,29.3,33.6
+Jayanagara,2024-04-03,54,40.0,45.9
+Jalahalli,2024-04-03,4,7.0,7.2
+Jeevanbheemanagar,2024-04-03,14,37.4,36.8
+Devanahalli Airport,2024-04-03,1,7.0,6.0
+City Market,2024-04-03,177,150.0,176.8
+Byatarayanapura,2024-04-03,20,19.5,19.0
+HSR Layout,2024-04-03,12,33.9,36.6
+Hulimavu,2024-04-03,19,14.3,13.1
+High ground,2024-04-03,28,18.1,16.3
+J.P. Nagar,2024-04-03,3,10.6,9.3
+Cubbon Park,2024-04-03,12,22.5,22.9
+HAL Old Airport,2024-04-03,29,161.9,212.4
+Basavanagudi,2024-04-03,54,36.0,40.6
+Hennuru,2024-04-03,5,3.1,3.7
+Bellandur,2024-04-03,63,27.4,27.8
+Chikkabanavara,2024-04-03,3,6.3,7.5
+Rajajinagar,2024-04-03,91,60.1,59.9
+Kengeri,2024-04-03,2,4.5,4.5
+Jnanabharathi,2024-04-03,4,5.1,5.2
+K.S. Layout,2024-04-03,4,6.0,6.6
+Sheshadripuram,2024-04-03,24,19.0,18.5
+Kodigehalli,2024-04-03,93,64.7,61.8
+Sadashivanagar,2024-04-03,21,25.9,25.1
+Shivajinagar,2024-04-03,127,229.1,189.7
+Adugodi,2024-04-03,19,33.0,34.5
+No Police Station,2024-04-03,14,2.6,3.0
+Kamakshipalya,2024-04-03,0,6.0,5.9
+Magadi Road,2024-04-03,22,79.1,85.7
+R.T. Nagar,2024-04-03,7,6.3,5.8
+Whitefield,2024-04-03,8,14.4,14.0
+Peenya,2024-04-03,14,6.2,6.9
+Ashok Nagar,2024-04-03,3,18.8,18.7
+Mico Layout,2024-04-03,7,24.5,23.0
+K.R. Pura,2024-04-03,48,33.7,31.1
+Thalagattapura,2024-04-03,16,7.8,7.3
+Banashankari,2024-04-03,68,18.9,16.2
+Vijayanagara,2024-04-03,67,185.0,143.0
+Mahadevapura,2024-04-03,74,40.0,38.4
+V.V.Puram (C.Pet),2024-04-03,22,10.3,10.2
+Banaswadi,2024-04-03,8,30.2,31.5
+K.G. Halli,2024-04-03,3,3.0,3.5
+Madiwala,2024-04-03,4,10.4,9.9
+Yeshwanthpura,2024-04-03,8,17.7,16.4
+Malleshwaram,2024-04-03,208,170.1,172.3
+Upparpet,2024-04-03,207,232.3,209.1
+Pulikeshinagar(F.Town),2024-04-03,6,21.0,21.2
+Hennuru,2024-04-04,0,3.0,3.5
+Bellandur,2024-04-04,40,35.8,35.1
+Malleshwaram,2024-04-04,149,188.7,198.4
+No Police Station,2024-04-04,23,4.8,4.7
+Mahadevapura,2024-04-04,54,47.9,44.4
+Whitefield,2024-04-04,25,14.4,13.9
+Halasur,2024-04-04,27,19.7,20.4
+Halasuru Gate,2024-04-04,22,42.0,45.4
+Mico Layout,2024-04-04,46,21.5,19.3
+Hebbala,2024-04-04,10,14.5,14.8
+Jnanabharathi,2024-04-04,3,5.0,4.6
+Byatarayanapura,2024-04-04,17,21.9,20.9
+Vijayanagara,2024-04-04,129,182.1,112.3
+Chikkajala,2024-04-04,1,30.1,26.5
+V.V.Puram (C.Pet),2024-04-04,13,10.8,11.7
+Yeshwanthpura,2024-04-04,5,18.0,15.4
+Upparpet,2024-04-04,160,230.1,243.4
+City Market,2024-04-04,157,150.4,153.9
+Thalagattapura,2024-04-04,9,9.0,9.0
+Cubbon Park,2024-04-04,5,22.1,20.3
+Chamarajpet,2024-04-04,27,21.2,23.5
+Shivajinagar,2024-04-04,203,217.1,154.0
+Devanahalli Airport,2024-04-04,0,5.5,5.1
+Sheshadripuram,2024-04-04,15,20.3,20.4
+Yelahanka,2024-04-04,21,11.2,13.4
+Sadashivanagar,2024-04-04,29,22.2,22.0
+Adugodi,2024-04-04,24,25.7,26.6
+Rajajinagar,2024-04-04,162,64.1,61.3
+Electronic City,2024-04-04,8,25.1,22.7
+R.T. Nagar,2024-04-04,18,6.3,6.2
+HAL Old Airport,2024-04-04,97,179.4,224.0
+Pulikeshinagar(F.Town),2024-04-04,45,19.5,18.2
+HSR Layout,2024-04-04,18,26.5,26.5
+Peenya,2024-04-04,2,6.9,7.8
+High ground,2024-04-04,22,19.4,20.0
+Ashok Nagar,2024-04-04,12,15.5,18.0
+Jayanagara,2024-04-04,16,39.5,41.5
+Kengeri,2024-04-04,2,5.3,5.1
+Kamakshipalya,2024-04-04,13,5.9,5.9
+Basavanagudi,2024-04-04,51,42.4,45.7
+J.P. Nagar,2024-04-04,16,10.2,9.3
+Kodigehalli,2024-04-04,149,64.9,65.9
+K.S. Layout,2024-04-04,4,5.8,6.0
+K.R. Pura,2024-04-04,9,39.1,41.2
+Jeevanbheemanagar,2024-04-04,22,36.2,30.8
+Banashankari,2024-04-04,8,22.0,16.1
+Wilson Garden,2024-04-04,18,38.5,36.9
+K.G. Halli,2024-04-04,5,3.0,3.3
+Banaswadi,2024-04-04,43,24.8,24.0
+Chikkabanavara,2024-04-04,4,6.0,5.8
+Jalahalli,2024-04-04,7,6.4,6.3
+Hulimavu,2024-04-04,1,15.2,14.1
+Madiwala,2024-04-04,3,9.5,8.2
+Magadi Road,2024-04-04,68,76.5,77.2
+Jayanagara,2024-04-05,63,33.8,34.6
+Vijayanagara,2024-04-05,45,192.2,130.9
+K.S. Layout,2024-04-05,0,5.5,5.1
+Rajajinagar,2024-04-05,48,79.9,76.3
+Chikkabanavara,2024-04-05,20,6.0,5.7
+Electronic City,2024-04-05,8,23.2,22.1
+Kamakshipalya,2024-04-05,2,8.3,7.4
+Adugodi,2024-04-05,0,27.0,27.6
+R.T. Nagar,2024-04-05,2,6.8,7.3
+Basavanagudi,2024-04-05,97,42.0,40.3
+HAL Old Airport,2024-04-05,25,109.5,134.9
+Byatarayanapura,2024-04-05,3,19.6,19.2
+Pulikeshinagar(F.Town),2024-04-05,17,25.5,27.0
+Jnanabharathi,2024-04-05,3,5.4,4.7
+Sadashivanagar,2024-04-05,21,26.4,23.9
+City Market,2024-04-05,70,137.7,155.4
+Chikkajala,2024-04-05,41,25.6,24.8
+K.G. Halli,2024-04-05,9,3.3,3.3
+Thalagattapura,2024-04-05,2,8.1,8.8
+Upparpet,2024-04-05,199,227.9,241.0
+Wilson Garden,2024-04-05,39,35.4,25.3
+Cubbon Park,2024-04-05,7,18.7,17.3
+Yeshwanthpura,2024-04-05,0,17.9,14.1
+Jeevanbheemanagar,2024-04-05,20,35.2,34.1
+Chamarajpet,2024-04-05,6,20.7,20.7
+Banaswadi,2024-04-05,3,29.7,28.1
+Jalahalli,2024-04-05,5,6.2,6.1
+Devanahalli Airport,2024-04-05,28,6.1,5.9
+Sheshadripuram,2024-04-05,3,18.6,17.9
+K.R. Pura,2024-04-05,8,34.7,32.3
+Yelahanka,2024-04-05,20,14.0,14.9
+Shivajinagar,2024-04-05,37,223.6,189.1
+V.V.Puram (C.Pet),2024-04-05,1,11.0,11.4
+High ground,2024-04-05,4,19.3,19.9
+Banashankari,2024-04-05,9,14.6,12.4
+HSR Layout,2024-04-05,36,25.4,23.7
+Mico Layout,2024-04-05,4,26.9,24.5
+Hebbala,2024-04-05,4,14.5,15.8
+Halasuru Gate,2024-04-05,18,40.9,42.0
+Kodigehalli,2024-04-05,129,76.2,87.0
+Malleshwaram,2024-04-05,212,165.5,177.6
+J.P. Nagar,2024-04-05,0,10.8,10.9
+Whitefield,2024-04-05,10,15.9,16.4
+Hulimavu,2024-04-05,24,13.1,12.8
+Ashok Nagar,2024-04-05,4,16.9,19.1
+Halasur,2024-04-05,4,19.4,20.7
+Kengeri,2024-04-05,4,3.8,4.0
+Bellandur,2024-04-05,2,35.6,44.8
+Hennuru,2024-04-05,62,2.9,3.4
+Mahadevapura,2024-04-05,4,44.2,44.0
+Magadi Road,2024-04-05,28,76.8,64.4
+Peenya,2024-04-05,6,6.0,5.7
+Madiwala,2024-04-05,2,9.4,8.1
+Hennuru,2024-04-06,29,29.4,28.7
+Wilson Garden,2024-04-06,39,40.1,37.4
+Chikkabanavara,2024-04-06,7,7.9,8.4
+Malleshwaram,2024-04-06,251,213.6,167.6
+Cubbon Park,2024-04-06,9,19.1,18.5
+Vijayanagara,2024-04-06,22,174.2,140.4
+Hebbala,2024-04-06,4,13.8,15.6
+Bellandur,2024-04-06,34,25.8,25.6
+Magadi Road,2024-04-06,65,74.4,78.9
+Thalagattapura,2024-04-06,4,7.5,7.5
+Jnanabharathi,2024-04-06,8,5.3,5.4
+Chikkajala,2024-04-06,7,29.4,33.2
+Hulimavu,2024-04-06,6,15.4,17.3
+Chamarajpet,2024-04-06,3,20.2,18.7
+Yeshwanthpura,2024-04-06,2,17.6,15.2
+City Market,2024-04-06,115,113.6,100.1
+V.V.Puram (C.Pet),2024-04-06,4,10.5,10.7
+Mahadevapura,2024-04-06,45,41.9,43.4
+Upparpet,2024-04-06,371,255.5,248.1
+Banaswadi,2024-04-06,24,25.0,24.9
+Jeevanbheemanagar,2024-04-06,35,33.7,43.2
+Madiwala,2024-04-06,2,9.4,9.0
+K.G. Halli,2024-04-06,13,4.8,5.3
+HSR Layout,2024-04-06,21,31.1,33.3
+Ashok Nagar,2024-04-06,3,15.7,19.1
+Kamakshipalya,2024-04-06,18,6.4,7.0
+Pulikeshinagar(F.Town),2024-04-06,13,19.4,19.1
+Jalahalli,2024-04-06,8,6.4,7.1
+Byatarayanapura,2024-04-06,1,19.8,18.5
+HAL Old Airport,2024-04-06,72,146.8,147.7
+Peenya,2024-04-06,18,6.4,7.2
+Basavanagudi,2024-04-06,94,67.9,66.2
+Banashankari,2024-04-06,11,13.7,14.0
+R.T. Nagar,2024-04-06,14,6.2,6.7
+High ground,2024-04-06,13,18.6,19.6
+Electronic City,2024-04-06,2,23.5,21.4
+Shivajinagar,2024-04-06,87,208.8,159.2
+K.S. Layout,2024-04-06,7,5.7,5.8
+J.P. Nagar,2024-04-06,1,9.8,9.9
+Halasur,2024-04-06,18,15.7,16.5
+Rajajinagar,2024-04-06,100,71.3,61.7
+Kodigehalli,2024-04-06,114,83.3,75.0
+Devanahalli Airport,2024-04-06,0,12.4,15.9
+Sheshadripuram,2024-04-06,16,18.0,17.3
+Mico Layout,2024-04-06,11,21.8,16.5
+Halasuru Gate,2024-04-06,26,39.4,40.8
+K.R. Pura,2024-04-06,48,33.9,42.3
+Sadashivanagar,2024-04-06,15,24.9,21.3
+Yelahanka,2024-04-06,2,13.1,15.0
+Jayanagara,2024-04-06,12,45.2,48.2
+Whitefield,2024-04-06,7,16.5,15.6
+Kengeri,2024-04-06,1,3.7,4.7
+Adugodi,2024-04-06,20,24.9,24.5
+Banaswadi,2024-04-07,20,27.0,28.9
+Ashok Nagar,2024-04-07,10,15.6,18.1
+Bellandur,2024-04-07,38,31.8,31.4
+Basavanagudi,2024-04-07,50,78.4,78.1
+Byatarayanapura,2024-04-07,17,20.4,15.6
+Banashankari,2024-04-07,4,15.2,14.9
+Adugodi,2024-04-07,74,25.4,26.4
+Chamarajpet,2024-04-07,33,19.8,17.9
+Vijayanagara,2024-04-07,56,178.5,139.5
+Yeshwanthpura,2024-04-07,3,19.1,15.4
+R.T. Nagar,2024-04-07,4,10.6,10.3
+Magadi Road,2024-04-07,34,65.9,69.0
+Hulimavu,2024-04-07,7,12.6,14.4
+J.P. Nagar,2024-04-07,4,9.8,10.1
+Pulikeshinagar(F.Town),2024-04-07,46,19.4,20.4
+Peenya,2024-04-07,1,9.8,8.0
+Jalahalli,2024-04-07,6,6.7,8.3
+Whitefield,2024-04-07,8,16.2,13.8
+Jayanagara,2024-04-07,20,29.9,31.9
+Mico Layout,2024-04-07,18,21.5,20.7
+Wilson Garden,2024-04-07,50,41.3,28.1
+Jeevanbheemanagar,2024-04-07,38,37.0,45.7
+Malleshwaram,2024-04-07,285,302.3,316.5
+Chikkabanavara,2024-04-07,17,6.8,7.2
+Jnanabharathi,2024-04-07,3,6.8,7.6
+K.G. Halli,2024-04-07,1,7.3,6.9
+K.R. Pura,2024-04-07,121,38.4,45.0
+Mahadevapura,2024-04-07,148,44.2,44.2
+K.S. Layout,2024-04-07,9,6.0,6.5
+Kamakshipalya,2024-04-07,8,11.3,12.1
+Kodigehalli,2024-04-07,74,79.5,91.8
+Hennuru,2024-04-07,50,10.5,12.3
+Hebbala,2024-04-07,11,13.2,14.9
+High ground,2024-04-07,13,18.6,18.0
+Madiwala,2024-04-07,4,9.6,9.1
+Thalagattapura,2024-04-07,16,8.0,8.1
+Cubbon Park,2024-04-07,19,19.5,20.2
+Yelahanka,2024-04-07,6,16.4,12.3
+Rajajinagar,2024-04-07,68,77.6,74.8
+Electronic City,2024-04-07,61,23.7,24.3
+Shivajinagar,2024-04-07,173,217.9,359.4
+Upparpet,2024-04-07,425,250.2,219.4
+City Market,2024-04-07,105,127.3,116.3
+Devanahalli Airport,2024-04-07,5,5.8,6.4
+HAL Old Airport,2024-04-07,8,140.2,123.4
+HSR Layout,2024-04-07,15,27.3,31.7
+V.V.Puram (C.Pet),2024-04-07,7,10.8,10.8
+Halasur,2024-04-07,16,16.4,17.4
+Sadashivanagar,2024-04-07,11,23.2,19.8
+Halasuru Gate,2024-04-07,61,37.0,42.8
+Chikkajala,2024-04-07,30,21.4,22.8
+Sheshadripuram,2024-04-07,15,18.9,16.5
+Upparpet,2024-04-08,269,218.5,177.4
+Ashok Nagar,2024-04-08,4,15.0,15.5
+Magadi Road,2024-04-08,62,60.5,68.7
+Mahadevapura,2024-04-08,14,57.8,70.8
+R.T. Nagar,2024-04-08,1,7.1,5.8
+Malleshwaram,2024-04-08,163,279.2,229.1
+Mico Layout,2024-04-08,2,14.5,13.5
+Whitefield,2024-04-08,7,13.3,11.1
+Sheshadripuram,2024-04-08,6,13.5,12.2
+Sadashivanagar,2024-04-08,6,14.4,12.1
+Adugodi,2024-04-08,13,31.9,31.5
+Pulikeshinagar(F.Town),2024-04-08,5,16.2,13.3
+Rajajinagar,2024-04-08,237,67.8,60.2
+Thalagattapura,2024-04-08,15,7.8,7.0
+Shivajinagar,2024-04-08,250,139.2,99.7
+Chikkabanavara,2024-04-08,8,8.6,7.3
+Kodigehalli,2024-04-08,121,68.2,69.7
+Chikkajala,2024-04-08,8,17.0,17.6
+Chamarajpet,2024-04-08,13,14.8,12.9
+City Market,2024-04-08,90,99.4,66.0
+Cubbon Park,2024-04-08,23,14.4,13.7
+Yelahanka,2024-04-08,3,10.7,9.7
+Devanahalli Airport,2024-04-08,5,5.3,4.1
+Byatarayanapura,2024-04-08,15,14.5,11.3
+Electronic City,2024-04-08,23,32.3,21.0
+HAL Old Airport,2024-04-08,31,129.2,167.8
+HSR Layout,2024-04-08,3,15.7,16.1
+Halasur,2024-04-08,118,14.1,11.7
+Halasuru Gate,2024-04-08,7,30.2,29.1
+Bellandur,2024-04-08,13,18.5,17.9
+Hebbala,2024-04-08,12,13.2,11.3
+Hennuru,2024-04-08,13,17.5,13.4
+High ground,2024-04-08,4,13.3,11.7
+Hulimavu,2024-04-08,43,11.9,11.5
+Basavanagudi,2024-04-08,48,48.8,39.3
+J.P. Nagar,2024-04-08,1,9.0,7.4
+Jalahalli,2024-04-08,5,6.0,5.3
+Vijayanagara,2024-04-08,33,149.8,116.4
+Jayanagara,2024-04-08,65,19.6,12.1
+Wilson Garden,2024-04-08,65,29.6,19.8
+Banaswadi,2024-04-08,1,15.7,13.9
+Jeevanbheemanagar,2024-04-08,22,26.5,27.0
+Jnanabharathi,2024-04-08,2,5.5,3.8
+K.G. Halli,2024-04-08,3,4.6,3.0
+K.R. Pura,2024-04-08,130,34.3,33.1
+Kamakshipalya,2024-04-08,23,8.7,8.2
+Madiwala,2024-04-08,19,6.0,4.9
+Yeshwanthpura,2024-04-08,20,11.0,8.2
